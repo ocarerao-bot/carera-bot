@@ -1,16 +1,16 @@
-dir: p205
-File:1984 Peugeot 205 GT.jpg
-File:2016 Peugeot 208 Allure PureTech - 1200cc 1.2 (100PS) Petrol - Silver - 07-2024, Front.jpg
-File:Peugeot 205 (1990–1998) Wien 26 July 2020 JM (1).jpg
-File:Peugeot 205 GTi Tolman Edition 1.9 Front.jpg
-File:Peugeot 208 Hybrid 145 e-DSC6 GT (II, Facelift) – f 25012026.jpg
-File:Peugeot e-208 Allure (II) – f 26122020.jpg
-search: Peugeot 205 GTI red || 205;GTI,GTi,GT,XS,XR,GR,1983,1984,1985,1986,1987,1988;red,rouge,rot,Vallelunga || interior,engine,Innenraum,T16,rally,Rallye,rear,Heck,206,cabriolet,CTI
-search: Peugeot 205 blue || 205;GTI,GTi,GT,XS,XR,GR,Junior,1983,1984,1985,1986,1987,1988;blue,bleu,blau,Miami || interior,engine,Innenraum,T16,rally,Rallye,rear,Heck,206
-search: Peugeot 205 yellow || 205;yellow,jaune,gelb,green,vert,grün,orange || interior,engine,Innenraum,T16,rally,Rallye,rear,Heck,206
-search: Peugeot 208 2012 red || 208;2012,2013,2014,2015,2016,GTi,Allure,Active;red,rouge,rot || interior,engine,Innenraum,T16,R2,R5,rally,Rallye,rear,Heck,2019,2020,e-208,II
-search: Peugeot 208 2012 blue || 208;2012,2013,2014,2015,2016,GTi,Allure,Active,XY;blue,bleu,blau,Virtuo || interior,engine,Innenraum,T16,R2,R5,rally,Rallye,rear,Heck,2019,2020,e-208,II
-search: Peugeot 208 2012 orange || 208;2012,2013,2014,2015,2016,GTi,Allure,XY;orange,yellow,jaune,green || interior,engine,Innenraum,T16,R2,R5,rally,Rallye,rear,Heck,II
-search: Peugeot 208 II facelift || 208;II,2023,2024,2025,Facelift;blue,bleu,yellow,jaune,Agueda,Vertigo,red,orange,Fusion,green || interior,engine,Innenraum,rally,Rallye,Rally4,rear,Heck
-search: Peugeot e-208 yellow || 208;II,2019,2020,2021,2024,e-208;yellow,jaune,Faro,orange,Fusion || interior,engine,Innenraum,rally,Rallye,Rally4,rear,Heck,charging
-search: Peugeot 208 Vertigo blue || 208;II,2019,2020,2021,2024,2025,e-208;blue,bleu,Vertigo,red,Elixir || interior,engine,Innenraum,rally,Rallye,Rally4,rear,Heck
+dir: corolla
+File:Toyota Corolla (E10) Front.jpg
+File:Toyota Corolla 2door Deluxe (KE10) '66 (1).jpg
+File:Toyota Corolla 4door Deluxe (KE10) '67 (1).jpg
+File:Toyota Corolla (E110) 01.jpg
+File:Toyota Corolla 1.6 GLi 1999 (with EU-spec front fascia) (1).jpg
+File:Toyota Corolla E110 front 20080215.jpg
+File:TOYOTA COROLLA SEDAN (E210) China (13).jpg
+File:Toyota Corolla (E210) Washington DC Metro Area, USA (1).jpg
+File:Toyota Corolla E210 sedan Sanming 01 2022-07-27.jpg
+search: Toyota Corolla KE10 || Corolla;KE10,E10,1966,1967,1968,1969 || interior,engine,rear,Heck,E20,KE20
+search: Toyota Corolla 1100 1966 red || Corolla;KE10,E10,1100,1966,1967,1968;red,orange,yellow,blue,green || interior,engine,rear,Heck,E20,KE20
+search: Toyota Corolla E110 red || Corolla;E110,AE110,AE111,1997,1998,1999,2000;red,blue,green,yellow || interior,engine,rear,Heck,WRC,rally,E120
+search: Toyota Corolla E110 hatchback || Corolla;E110,1997,1998,1999,2000,Liftback,hatchback,G6 || interior,engine,rear,Heck,WRC,rally,E120
+search: Toyota Corolla E210 hatchback || Corolla;E210,2019,2020,2021,2022,2023,2024,2025;red,blue,orange,Hybrid,GR || interior,engine,rear,Heck,Cross,E170,E140
+search: Toyota GR Corolla || GR Corolla;2023,2024,2025 || interior,engine,rear,Heck
