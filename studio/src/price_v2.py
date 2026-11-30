@@ -13,6 +13,9 @@ ERAS=B.ERAS            # [oldest, middle, today] dicts like in price_r5.py (year
 NAME="RENAULT 5"       # label shown in the hook
 OUTDIR="/home/claude/vid/r5v2/out/"
 # -------------------------------------------------------------
+# rounded prices on screen + in the voice (user, 2026-11-30): <10k → 100s, <100k → 500s, else 1,000s
+def rnd(v): s=100 if v<10000 else 500 if v<100000 else 1000; return int(round(v/s)*s)
+for _e in ERAS: _e.setdefault("exact",_e["price"]); _e["price"]=rnd(_e["exact"])
 REVEAL=13.5
 OFF={"hook":0,"h1":3.5,"h2":7.5,"cd":11.5,"rv":13.5}
 class Bar:
@@ -98,7 +101,7 @@ def reveal():
     ls.append(L(sprite(e,820),540,620,-3,0,0.3,"settle",idle=(5,3,0.8)))
     ls.append(Counter(e["price"],540,1000,0.1,dur=0.9,cur=e["cur"]))
     ls.append(L(U.hard_shadow(U.label(e["note"].replace(" · GERMANY",""),38,(255,255,255),(15,15,15))),540,1135,-2,1.1,0.3,"pop"))
-    n=ERAS[2]["price"]//e["price"]
+    n=ERAS[2]["exact"]//e["exact"]
     ls.append(L(U.hard_shadow(U.label(f"{n} OF THESE = 1 NEW ONE",54,(15,15,15),(0,235,170))),540,1270,2,1.5,0.3,"pop"))
     ls.append(Delayed(Pulse(U.hard_shadow(U.label("DID YOU GUESS RIGHT? ↓",62,(255,255,255),(15,15,15))),540,1420),2.0))
     ls.append(L(U.hard_shadow(U.label("COMMENT!",52,(15,15,15),(255,214,40))),270,1580,-6,2.4,0.3,"pop"))

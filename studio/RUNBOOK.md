@@ -138,7 +138,7 @@ at the top (`MP`, `ERAS` = [oldest, middle, today] with year/car/cw/cy/price/not
 - `cd`: "LAST" (white) / "CHANCE!" (red), price tag spinning like a slot machine, drumroll, logo timer grows to the
   centre. Voice ONLY "Last chance..." (never count "three, two, one" – user found it robotic).
 - `rv`: "<YEAR> PRICE:", price counts up, note line, "N OF THESE = 1 NEW ONE" (N = floor(today/oldest)),
-  "DID YOU GUESS RIGHT? ↓", COMMENT!, pulsing FOLLOW +. Voice: "<full number> dollars! Did you guess right?"
+  "DID YOU GUESS RIGHT? ↓", COMMENT!, pulsing FOLLOW +. Voice: "<full rounded number> dollars! Did you guess right?" (prices are ROUNDED, see below)
 - **Logo timer** (`src/logotimer.py`, style "A" = spray clock in the profile colours, user's choice) sits top right
   (930,300, size 210) the whole time, counts down to the reveal; texts stay on the LEFT. Do not move or restyle it.
 - Pinned comment suggestion: "Closest guess gets pinned 📌 No googling! 😅".
@@ -151,7 +151,13 @@ at the top (`MP`, `ERAS` = [oldest, middle, today] with year/car/cw/cy/price/not
   real source. Convert to **USD at that year's annual average rate** (FRED, e.g. `AEXUSUK`, `CCUSMA02DEA618N`;
   1970 GBP = 2.40) and today's rate (ECB / Trading Economics). Show the local price small in the note line.
   Not inflation-adjusted (say so in the captions).
-- Voice says the **full number with "dollars"** ("Twenty-nine thousand, four hundred eighty dollars").
+- **ROUNDED prices (user, 2026-11-30 – exact numbers like 12,456 are impossible to guess):** the template rounds
+  automatically (`rnd()`: under $10,000 → nearest 100, under $100,000 → nearest 500, above → nearest 1,000), e.g.
+  12,456 → **$12,500**, 4,780 → $4,800, 158,240 → $158,000. Put the EXACT USD value in `price`; the template keeps it
+  as `exact` (used for "N OF THESE"). The note line keeps the exact local price (source). Voice says the ROUNDED
+  number with "about" in the hints ("Hint: today's M5 is about one hundred fifty-eight thousand dollars.") and
+  plainly in the reveal ("Twelve thousand five hundred dollars! Did you guess right?"). Captions: "prices rounded".
+- Voice says the **full (rounded) number with "dollars"**.
 - CTA: "N OF THESE = ONE NEW ONE" with N = floor(new/old) small cars in a grid, plus
   the FIXED question label **"WHAT'S YOUR PRICE ERA? ↓"** (user's choice, 2026-11-16; replaces "YEAR OR YEAR? YOU ONLY GET ONE"),
   COMMENT!, pulsing FOLLOW +. Voice e.g. "N old ones for one new one... what's your price era?". Never "what was your first car".
