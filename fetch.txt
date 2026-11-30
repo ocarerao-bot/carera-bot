@@ -1,16 +1,13 @@
-dir: corolla
-File:Toyota Corolla (E10) Front.jpg
-File:Toyota Corolla 2door Deluxe (KE10) '66 (1).jpg
-File:Toyota Corolla 4door Deluxe (KE10) '67 (1).jpg
-File:Toyota Corolla (E110) 01.jpg
-File:Toyota Corolla 1.6 GLi 1999 (with EU-spec front fascia) (1).jpg
-File:Toyota Corolla E110 front 20080215.jpg
-File:TOYOTA COROLLA SEDAN (E210) China (13).jpg
-File:Toyota Corolla (E210) Washington DC Metro Area, USA (1).jpg
-File:Toyota Corolla E210 sedan Sanming 01 2022-07-27.jpg
-search: Toyota Corolla KE10 || Corolla;KE10,E10,1966,1967,1968,1969 || interior,engine,rear,Heck,E20,KE20
-search: Toyota Corolla 1100 1966 red || Corolla;KE10,E10,1100,1966,1967,1968;red,orange,yellow,blue,green || interior,engine,rear,Heck,E20,KE20
-search: Toyota Corolla E110 red || Corolla;E110,AE110,AE111,1997,1998,1999,2000;red,blue,green,yellow || interior,engine,rear,Heck,WRC,rally,E120
-search: Toyota Corolla E110 hatchback || Corolla;E110,1997,1998,1999,2000,Liftback,hatchback,G6 || interior,engine,rear,Heck,WRC,rally,E120
-search: Toyota Corolla E210 hatchback || Corolla;E210,2019,2020,2021,2022,2023,2024,2025;red,blue,orange,Hybrid,GR || interior,engine,rear,Heck,Cross,E170,E140
-search: Toyota GR Corolla || GR Corolla;2023,2024,2025 || interior,engine,rear,Heck
+dir: fiesta
+File:1978 Ford Fiesta 1.1 L.jpg
+File:Ford Fiesta MK1 front 20071023.jpg
+File:MK1 Ford Fiesta 4.jpg
+File:Fiesta mk4 Techno front.jpg
+File:Ford Fiesta MK4 (1995-1999) front.jpg
+File:Ford Fiesta MK4 front 20070926.jpg
+File:2017 Ford Fiesta Zetec 1.1 Front.jpg
+search: Ford Fiesta Mk1 orange || Fiesta;Mk1,MkI,1976,1977,1978,1979,1980,1981;orange,red,yellow,green,blue || interior,engine,rear,Heck,rally,Mk2
+search: Ford Fiesta Mk1 Ghia || Fiesta;Mk1,MkI,1976,1977,1978,1979,1980,1981,Ghia,S || interior,engine,rear,Heck,rally,Mk2
+search: Ford Fiesta Mk4 red || Fiesta;Mk4,MkIV,1995,1996,1997,1998,1999;red,blue,green,yellow || interior,engine,rear,Heck,rally,Mk5
+search: Ford Fiesta Mk8 ST || Fiesta;2017,2018,2019,2020,2021,2022,ST,Mk8,Mk7;red,blue,orange,yellow,green || interior,engine,rear,Heck,rally,WRC
+search: Ford Fiesta 2018 front || Fiesta;2017,2018,2019,2020,2021,2022,Mk8,Mk7 || interior,engine,rear,Heck,rally,WRC,2008,2013
