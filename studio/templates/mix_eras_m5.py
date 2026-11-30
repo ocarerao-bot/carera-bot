@@ -61,11 +61,11 @@ LINES={"hook":("One car. Three eras. The BMW M5!",0.15,3.8),
 "e74":("Eighty-five. Under the hood... the engine of the M1 supercar.",4.1,3.85),
 "e97":("Ninety-eight. The first V8 M5... four hundred horsepower.",8.1,3.85),
 "e24":("Today? A plug-in hybrid. Seven hundred twenty-seven horsepower!",12.1,3.85),
-"cta":("So... which era is your era?",16.15,3.8)}
+"cta":("Which era is your era?",16.15,3.8)}
 CHUNKS={"e74":[("Eighty-five.",["1985."],[]),("Under the hood...",["UNDER THE","HOOD..."],["HOOD..."]),("the engine of the M1 supercar.",["THE M1 SUPERCAR'S","ENGINE"],["ENGINE"])],
 "e97":[("Ninety-eight.",["1998."],[]),("The first V8 M5...",["THE FIRST","V8 M5"],["V8 M5"]),("four hundred horsepower.",["400","HORSEPOWER"],["HORSEPOWER"])],
 "e24":[("Today?",["TODAY?"],[]),("A plug-in hybrid.",["A PLUG-IN","HYBRID"],["HYBRID"]),("Seven hundred twenty-seven horsepower!",["727","HORSEPOWER!"],["HORSEPOWER!"])],
-"cta":[("So...",None,[]),("which era is your era?",["WHICH ERA IS","YOUR ERA? ↓"],["YOUR ERA? ↓"])]}
+"cta":[("Which era is your era?",["WHICH ERA IS","YOUR ERA? ↓"],["YOUR ERA? ↓"])]}
 SPEED={}
 voice=np.zeros(N,np.float32)
 for name,(txt,t,mx) in LINES.items():

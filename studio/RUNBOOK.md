@@ -120,7 +120,7 @@ Copy and adapt: `src/m5cfg.py` → `src/<slug>cfg.py`, `src/anim7k.py` → `src/
 - Content: one **real, strong technical/unique fact per generation** (verify with sources; see "Rules from the user's
   feedback" at the top – never trivial size facts). **No prices. No "1/2/3" numbering.** Hook voice says make + model.
 - Hook label (short teaser). CTA is FIXED (user's choice, 2026-11-16): big text **"WHICH ERA" / "IS YOUR ERA?"**,
-  subtitle "WHICH ERA IS / YOUR ERA? ↓", voice e.g. "So... which era is your era?". Do not use "be honest" / debate lines.
+  subtitle "WHICH ERA IS / YOUR ERA? ↓", voice EXACTLY "Which era is your era?" – **no "So..." in front (user, 2026-11-30)**. Do not use "be honest" / debate lines.
 - Voice lines in `LINES` (hook, e74, e97, e24, cta) + subtitle `CHUNKS` (style C, as in the template).
   After the mix: `sub/timing.json` → set `cta[-1].t1 = 4.0` (see history in Opel run).
 
