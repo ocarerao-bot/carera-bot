@@ -1,13 +1,13 @@
-dir: fiesta
-File:1978 Ford Fiesta 1.1 L.jpg
-File:Ford Fiesta MK1 front 20071023.jpg
-File:MK1 Ford Fiesta 4.jpg
-File:Fiesta mk4 Techno front.jpg
-File:Ford Fiesta MK4 (1995-1999) front.jpg
-File:Ford Fiesta MK4 front 20070926.jpg
-File:2017 Ford Fiesta Zetec 1.1 Front.jpg
-search: Ford Fiesta Mk1 orange || Fiesta;Mk1,MkI,1976,1977,1978,1979,1980,1981;orange,red,yellow,green,blue || interior,engine,rear,Heck,rally,Mk2
-search: Ford Fiesta Mk1 Ghia || Fiesta;Mk1,MkI,1976,1977,1978,1979,1980,1981,Ghia,S || interior,engine,rear,Heck,rally,Mk2
-search: Ford Fiesta Mk4 red || Fiesta;Mk4,MkIV,1995,1996,1997,1998,1999;red,blue,green,yellow || interior,engine,rear,Heck,rally,Mk5
-search: Ford Fiesta Mk8 ST || Fiesta;2017,2018,2019,2020,2021,2022,ST,Mk8,Mk7;red,blue,orange,yellow,green || interior,engine,rear,Heck,rally,WRC
-search: Ford Fiesta 2018 front || Fiesta;2017,2018,2019,2020,2021,2022,Mk8,Mk7 || interior,engine,rear,Heck,rally,WRC,2008,2013
+dir: escort
+File:Ford Escort MK1 RS1600 (53258192600).jpg
+File:Ford Escort Mk1 (15903733986).jpg
+File:2001 (51) Ford Focus Zetec Auto.jpg
+File:2002 (02) Ford Focus Ghia.jpg
+File:Ford Focus Turnier MK1 front.jpg
+File:Ford Focus MK4 sedan 001.jpg
+search: Ford Escort Mk1 orange || Escort;Mk1,MkI,1968,1969,1970,1971,1972,1973,1300,1100;orange,red,yellow,green,blue || interior,engine,rear,Heck,Van,Mk2,MkII
+search: Ford Escort Mk1 1300 GT || Escort;Mk1,MkI,1968,1969,1970,1971,1972,1973,GT,Mexico,Twin Cam,1300 || interior,engine,rear,Heck,Van,Mk2,MkII
+search: Ford Focus Mk1 1998 || Focus;Mk1,MkI,1998,1999,2000,2001;red,blue,green,yellow,orange || interior,engine,rear,Heck,WRC,Turnier,estate,Mk2,ST
+search: Ford Focus Mk1 hatchback front || Focus;Mk1,MkI,1998,1999,2000,2001,2002 || interior,engine,rear,Heck,WRC,Mk2,ST,RS
+search: Ford Focus Mk4 ST-Line || Focus;Mk4,MkIV,2018,2019,2020,2021,2022,2023,ST-Line,Titanium,Active;red,blue,orange,green || interior,engine,rear,Heck,Mk3
+search: Ford Focus 2022 facelift front || Focus;Mk4,MkIV,2022,2023,2024,ST-Line,Titanium,ST || interior,engine,rear,Heck,Mk3
