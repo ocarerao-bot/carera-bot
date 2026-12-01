@@ -1,13 +1,5 @@
-dir: escort
-File:Ford Escort MK1 RS1600 (53258192600).jpg
-File:Ford Escort Mk1 (15903733986).jpg
-File:2001 (51) Ford Focus Zetec Auto.jpg
-File:2002 (02) Ford Focus Ghia.jpg
-File:Ford Focus Turnier MK1 front.jpg
-File:Ford Focus MK4 sedan 001.jpg
-search: Ford Escort Mk1 orange || Escort;Mk1,MkI,1968,1969,1970,1971,1972,1973,1300,1100;orange,red,yellow,green,blue || interior,engine,rear,Heck,Van,Mk2,MkII
-search: Ford Escort Mk1 1300 GT || Escort;Mk1,MkI,1968,1969,1970,1971,1972,1973,GT,Mexico,Twin Cam,1300 || interior,engine,rear,Heck,Van,Mk2,MkII
-search: Ford Focus Mk1 1998 || Focus;Mk1,MkI,1998,1999,2000,2001;red,blue,green,yellow,orange || interior,engine,rear,Heck,WRC,Turnier,estate,Mk2,ST
-search: Ford Focus Mk1 hatchback front || Focus;Mk1,MkI,1998,1999,2000,2001,2002 || interior,engine,rear,Heck,WRC,Mk2,ST,RS
-search: Ford Focus Mk4 ST-Line || Focus;Mk4,MkIV,2018,2019,2020,2021,2022,2023,ST-Line,Titanium,Active;red,blue,orange,green || interior,engine,rear,Heck,Mk3
-search: Ford Focus 2022 facelift front || Focus;Mk4,MkIV,2022,2023,2024,ST-Line,Titanium,ST || interior,engine,rear,Heck,Mk3
+dir: escort2
+search: 2019 Ford Focus ST-Line front || Focus;2018,2019,2020,2021,2022,2023,2024;ST-Line,Titanium,Zetec,Vignale,Active,ST || interior,engine,rear,Heck,Mk3,Mk2,Mk1,estate,Turnier,wagon
+search: Ford Focus IV front || Focus;IV,Mk4,MkIV,C519 || interior,engine,rear,Heck,Mk3,Turnier,estate,wagon,sedan
+search: Ford Focus ST 2019 orange || Focus;ST,2019,2020,2021,2022;orange,red,blue,yellow || interior,engine,rear,Heck,Mk3,Mk2,Mk1,estate,Turnier,wagon,2012,2015
+search: Ford Focus 2022 facelift hatchback || Focus;2022,2023,2024,facelift,Facelift || interior,engine,rear,Heck,Mk3,Turnier,estate,wagon
