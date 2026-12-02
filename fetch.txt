@@ -1,5 +1,18 @@
-dir: escort2
-search: 2019 Ford Focus ST-Line front || Focus;2018,2019,2020,2021,2022,2023,2024;ST-Line,Titanium,Zetec,Vignale,Active,ST || interior,engine,rear,Heck,Mk3,Mk2,Mk1,estate,Turnier,wagon
-search: Ford Focus IV front || Focus;IV,Mk4,MkIV,C519 || interior,engine,rear,Heck,Mk3,Turnier,estate,wagon,sedan
-search: Ford Focus ST 2019 orange || Focus;ST,2019,2020,2021,2022;orange,red,blue,yellow || interior,engine,rear,Heck,Mk3,Mk2,Mk1,estate,Turnier,wagon,2012,2015
-search: Ford Focus 2022 facelift hatchback || Focus;2022,2023,2024,facelift,Facelift || interior,engine,rear,Heck,Mk3,Turnier,estate,wagon
+dir: corsa
+File:1993-1995 Opel Corsa B GSi 16V 02 Front Left.jpg
+File:2023 Opel Corsa F IMG 8800.jpg
+File:Opel Corsa A GSi.jpg
+File:Opel Corsa A IMG 9936.jpg
+File:Opel Corsa A Michalak Spider Classic-Gala 2021 1X7A0125.jpg
+File:Opel Corsa B prefacelift 1993-1997 special edition CITY frontdoorleft 2008-03-27 A.jpg
+File:Opel Corsa B prefacelift 1993-1997 special edition CITY frontdoorleft 2008-06-07 A.jpg
+File:Opel Corsa F IMG 3317.jpg
+File:Opel Corsa F.jpg
+search: Opel Corsa A front || Corsa;A,GT,SR,TR,1982,1983,1984,1985,1986,1987,1988,1989,1990 || interior,engine,rear,Heck,Innenraum,Motor,Rally,rallye,B,C,D,E,F
+search: Opel Corsa A red || Corsa;A,1983,1984,1985,1986,1987;red,rot,orange,yellow,gelb,blue,blau,green,grün || interior,engine,rear,Heck,Innenraum,Motor
+search: Vauxhall Nova || Nova;Vauxhall || interior,engine,rear,Chevrolet
+search: Opel Corsa B front || Corsa;B,1993,1994,1995,1996,1997,1998,1999,2000 || interior,engine,rear,Heck,Innenraum,Motor,Combo,Tigra,A,C,D,E,F
+search: Opel Corsa B red || Corsa;B,1993,1994,1995,1996,1997,1998;red,rot,yellow,gelb,blue,blau,green,grün,orange || interior,engine,rear,Heck,Innenraum,Combo
+search: Opel Corsa F front || Corsa;F,2019,2020,2021,2022,2023,2024,e,Corsa-e || interior,engine,rear,Heck,Innenraum,Motor,Rally,A,B,C,D,E
+search: Opel Corsa-e || Corsa;e,Electric,electric,Elektro || interior,engine,rear,Heck,Innenraum,charging,Rally
+search: Opel Corsa 2024 facelift || Corsa;2023,2024,2025,facelift,Facelift,F || interior,engine,rear,Heck,Innenraum
