@@ -14,6 +14,7 @@ Goal of every run: from the bot's *car of the day* make **two finished videos**
 other format.** If a price is hard to find, research harder (period brochures/price lists, period road tests,
 de/fr/it/ja Wikipedia, ADAC/Autobild/classic price guides, archive.org). If one era really has no verifiable price,
 pick another generation of the same model that has one. Never invent prices.
+**Car order (user, 2026-12-05):** never the same brand on consecutive days and mix countries (DE/FR/IT/UK/JP/US…). `cars.json` is ordered that way from index 35 – if you add or move cars, keep it so.
 
 **Fixed voice openings (user, 2026-11-27) – ALWAYS, no exceptions:**
 - "One car. Three eras." video: the very first words of the voice are **"One car. Three eras."**, then the make + model
@@ -199,6 +200,10 @@ author, licence, "via Wikimedia Commons, edited (cut-out, plates removed, …)"*
 hashtags), YouTube Shorts (`Title:` / `Description:` / `Tags:` lines, title with #shorts, description with credits), pinned comment
 (answer the CTA yourself first, e.g. "My era: 1960 🟥 What's yours? 👇" / "My price era: 1979 💸 Yours? 👇"),
 and a `## Voice-over script` section (the LINES of the mix with their time slots).
+**HASHTAGS: MAX 5 per caption (TikTok AND Instagram – both only accept 5; user, 2026-12-05).** Pick the 5 strongest:
+1 `#carera` + 1 make/model tag (e.g. `#golfgti`, `#mustang`) + 1 broad car tag (`#cars` or `#carsofinstagram`/`#cartok`)
++ 1 format tag (`#carhistory` for eras, `#guesstheprice` for price) + 1 niche/era tag (`#classiccars`, `#jdm`, `#hothatch`, …).
+YouTube `Tags:` line is not limited (it is not a hashtag field); title keeps only `#shorts`.
 Keep one `## ` heading per piece: `deliver.py` sends EVERY piece as its own Telegram message (label + code block with
 copy button; YouTube split into title / description / tags) – the user wants to copy them one by one.
 Remind the user (Farsi) to set the AI label on all three platforms. List sources (links) in the Farsi message.
