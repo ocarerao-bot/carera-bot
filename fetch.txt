@@ -1,15 +1,15 @@
-dir: passat
-File:VW Passat GTI prototype Gen1 B1 1976 frontright 2013-04-11 A.JPG
-File:Volkswagen Passat B1 (front), Denpasar.jpg
-File:VW Passat Variant B5 Facelift front.jpg
-File:Volkswagen Passat B5 front 20070323.jpg
-File:Volkswagen Passat Variant B9 1X7A1965.jpg
-File:Volkswagen Passat Variant B9 Automesse Ludwigsburg 2024 IMG 1635.jpg
-search: VW Passat B1 front || Passat;B1,32,1973,1974,1975,1976,1977,1978,1979,1980 || interior,engine,rear,Heck,Innenraum,Motor,B2,B3,B4,B5,B6,B7,B8,B9,Dasher,Santana
-search: VW Passat 1973 || Passat;B1,32,1973,1974,1975,1976,1977;red,rot,orange,yellow,gelb,blue,blau,green,grün || interior,engine,rear,Heck,Innenraum,B2,B3,B5
-search: Volkswagen Dasher || Dasher || interior,engine,rear,Heck,Innenraum,Motor
-search: VW Passat B5 front || Passat;B5,3B,1996,1997,1998,1999,2000 || interior,engine,rear,Heck,Innenraum,Motor,B5.5,3BG,Facelift,B6,B7,B8,B9,W8
-search: VW Passat B5 sedan || Passat;B5,3B,1997,1998,1999;red,rot,blue,blau,green,grün,yellow,gelb || interior,engine,rear,Heck,Innenraum,B6,B7,B8
-search: VW Passat W8 || Passat;W8 || interior,engine,rear,Heck,Innenraum,Motor
-search: VW Passat B9 Variant || Passat;B9,2024,2025,2026 || interior,engine,rear,Heck,Innenraum,Motor,Pro,China,B8,B7
-search: Volkswagen Passat 2024 Variant || Passat;Variant;2024,2025,B9 || interior,engine,rear,Heck,Innenraum,Pro,China,B8
+dir: scirocco
+File:Scirocco Mk1 sporting Pirelli Cinturato P6.jpg
+File:Volkswagen Scirocco Mk1 1974 one of the very early ones at North Weald in 2010.JPG
+File:White MK1 Scirocco 20V Turbo 01.jpg
+File:1993 Volkswagen Corrado SLC in Black, front left.jpg
+File:1993 Volkswagen Corrado VR6 (26373448283).jpg
+File:1994 Volkswagen Corrado VR6 (86598).jpg
+File:Moscow, Volkswagen Scirocco III white, Aug 2025 04.jpg
+File:VW Scirocco 1.4 TSI BlueMotion Technology Sport (III, Facelift) – Frontansicht, 21. April 2017, Düsseldorf.jpg
+search: VW Scirocco Mk1 || Scirocco;Mk1,I,53,1974,1975,1976,1977,1978,1979,1980,GLI,GTI,TS,LS;red,rot,orange,yellow,gelb,green,grün,blue,blau || interior,engine,rear,Heck,Innenraum,Motor,Mk2,II,III,Mk3,2008,racecar,GT24
+search: Volkswagen Scirocco 1974 || Scirocco;1974,1975,1976,1977,TS,LS,GLI,Mk1 || interior,engine,rear,Heck,Innenraum,Motor,Mk2,III,Mk3,2008,2009,2010,racecar
+search: VW Corrado G60 || Corrado;G60,VR6,16V,1988,1989,1990,1991,1992,1993,1994,1995;red,rot,green,grün,blue,blau,yellow,gelb,violet,purple,orange || interior,engine,rear,Heck,Innenraum,Motor
+search: Volkswagen Corrado front || Corrado || interior,engine,rear,Heck,Innenraum,Motor,black,schwarz,Black
+search: VW Scirocco III front || Scirocco;III,Mk3,2008,2009,2010,2011,2012,2013,2014,2015,R,TSI;red,rot,blue,blau,green,grün,yellow,gelb,orange || interior,engine,rear,Heck,Innenraum,Motor,Mk1,Mk2,racecar,GT24,white,weiß,black
+search: Volkswagen Scirocco R || Scirocco;R,2009,2010,2011,2012,2013,2014,III || interior,engine,rear,Heck,Innenraum,Motor,Mk1,Mk2,racecar,GT24
