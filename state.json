@@ -1,5 +1,5 @@
 {
- "next": 34,
+ "next": 35,
  "used": [
   "File:'04-'06 Jeep Wrangler TJ Convertible (Orange Julep).jpg",
   "File:-01 ITALY Fiat Panda 1980 ( 141) in snow in Milan.JPG",
@@ -26,8 +26,11 @@
   "File:1974 Audi 80 LS.jpg",
   "File:1978 Ford Fiesta 1.1 L.jpg",
   "File:1982 Toyota Land Cruiser FJ40 in Freeborn Red, front right.jpg",
+  "File:1982 VW Mk1 Golf GTi 02.jpg",
   "File:1983 Toyota Celica Supra GT P-Type in Black, Front Right (Hilton Beach 2023).jpg",
   "File:1983 Toyota Celica Supra, front right, 09-28-2024.jpg",
+  "File:1983 Volkswagen Golf (Type 17) GTI 3-door hatchback (27031640344).jpg",
+  "File:1983 Volkswagen Golf (Type 17) GTI 3-door hatchback (27364981310).jpg",
   "File:1984 Mazda 323 (BD Series 2) Deluxe 5-door hatchback (2010-12-17) 01.jpg",
   "File:1984 Peugeot 205 GT.jpg",
   "File:1984 Toyota Celica Supra 2.8i.jpg",
@@ -277,6 +280,9 @@
   "File:Tuned Toyota Supra (A80) front.JPG",
   "File:VOLKSWAGEN BEETLE (A5) China (6).jpg",
   "File:VOLKSWAGEN BEETLE (A5) China (9).jpg",
+  "File:VOLKSWAGEN GOLF GTI (Mk8 CD1) China (25).jpg",
+  "File:VOLKSWAGEN GOLF GTI (Mk8 CD1) China (26).jpg",
+  "File:VOLKSWAGEN GOLF GTI 5 DOOR (Mk5 A5) China.jpg",
   "File:VOLKSWAGEN PASSAT PRO (VOLKSWAGEN PASSAT B9) China (5).jpg",
   "File:VW Passat GTI prototype Gen1 B1 1976 frontright 2013-04-11 A.JPG",
   "File:VW Passat Variant B5 Facelift front.jpg",
@@ -287,6 +293,9 @@
   "File:VW Scirocco 1.4 TSI BlueMotion Technology Sport (III, Facelift) – Frontansicht, 21. April 2017, Düsseldorf.jpg",
   "File:Volkswagen Beetle A5 Shishi 02 2022-09-26.jpg",
   "File:Volkswagen Beetle de 1965.jpg",
+  "File:Volkswagen Golf GTI Mk5 Candy White (1).jpg",
+  "File:Volkswagen Golf GTI Mk5 Candy White (2).jpg",
+  "File:Volkswagen Golf GTI Mk8 Dolphin Gray Metallic (1).jpg",
   "File:Volkswagen ID. Buzz 1X7A6258.jpg",
   "File:Volkswagen ID. Buzz 1X7A6264.jpg",
   "File:Volkswagen ID. Buzz 1X7A6724.jpg",
@@ -306,5 +315,5 @@
   "File:Willys-Overland CJ-2A.jpg",
   "File:Würgauer Bergrennen Porsche 911-20220911-RM-115032.jpg"
  ],
- "last": "2026-12-05"
+ "last": "2026-12-06"
 }
