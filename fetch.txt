@@ -1,15 +1,13 @@
-dir: scirocco
-File:Scirocco Mk1 sporting Pirelli Cinturato P6.jpg
-File:Volkswagen Scirocco Mk1 1974 one of the very early ones at North Weald in 2010.JPG
-File:White MK1 Scirocco 20V Turbo 01.jpg
-File:1993 Volkswagen Corrado SLC in Black, front left.jpg
-File:1993 Volkswagen Corrado VR6 (26373448283).jpg
-File:1994 Volkswagen Corrado VR6 (86598).jpg
-File:Moscow, Volkswagen Scirocco III white, Aug 2025 04.jpg
-File:VW Scirocco 1.4 TSI BlueMotion Technology Sport (III, Facelift) – Frontansicht, 21. April 2017, Düsseldorf.jpg
-search: VW Scirocco Mk1 || Scirocco;Mk1,I,53,1974,1975,1976,1977,1978,1979,1980,GLI,GTI,TS,LS;red,rot,orange,yellow,gelb,green,grün,blue,blau || interior,engine,rear,Heck,Innenraum,Motor,Mk2,II,III,Mk3,2008,racecar,GT24
-search: Volkswagen Scirocco 1974 || Scirocco;1974,1975,1976,1977,TS,LS,GLI,Mk1 || interior,engine,rear,Heck,Innenraum,Motor,Mk2,III,Mk3,2008,2009,2010,racecar
-search: VW Corrado G60 || Corrado;G60,VR6,16V,1988,1989,1990,1991,1992,1993,1994,1995;red,rot,green,grün,blue,blau,yellow,gelb,violet,purple,orange || interior,engine,rear,Heck,Innenraum,Motor
-search: Volkswagen Corrado front || Corrado || interior,engine,rear,Heck,Innenraum,Motor,black,schwarz,Black
-search: VW Scirocco III front || Scirocco;III,Mk3,2008,2009,2010,2011,2012,2013,2014,2015,R,TSI;red,rot,blue,blau,green,grün,yellow,gelb,orange || interior,engine,rear,Heck,Innenraum,Motor,Mk1,Mk2,racecar,GT24,white,weiß,black
-search: Volkswagen Scirocco R || Scirocco;R,2009,2010,2011,2012,2013,2014,III || interior,engine,rear,Heck,Innenraum,Motor,Mk1,Mk2,racecar,GT24
+dir: golfgti
+File:1982 VW Mk1 Golf GTi 02.jpg
+File:1983 Volkswagen Golf (Type 17) GTI 3-door hatchback (27031640344).jpg
+File:1983 Volkswagen Golf (Type 17) GTI 3-door hatchback (27364981310).jpg
+File:VOLKSWAGEN GOLF GTI (Mk8 CD1) China (25).jpg
+File:VOLKSWAGEN GOLF GTI 5 DOOR (Mk5 A5) China.jpg
+File:Volkswagen Golf GTI Mk8 Dolphin Gray Metallic (1).jpg
+search: VW Golf GTI Mk1 || GTI;Mk1,I,1976,1977,1978,1979,1980,1981,1982,1983,Type 17;red,rot,Mars,blue,blau,Helios,green,grün,yellow,orange || interior,engine,rear,Heck,Innenraum,Motor,Mk2,II,Cabriolet,Cabrio,Caddy,racecar,rally
+search: Volkswagen Golf GTI 1977 || GTI;1976,1977,1978,1979,1980,1981,1982,1983,Mk1 || interior,engine,rear,Heck,Innenraum,Motor,Mk2,Cabriolet,Cabrio,rally
+search: VW Golf V GTI || GTI;V,Mk5,2004,2005,2006,2007,2008,Edition 30,Pirelli;red,rot,Tornado,blue,blau,Laser,green,grün,yellow,orange || interior,engine,rear,Heck,Innenraum,Motor,Mk6,VI,Mk4,IV,Mk7,racecar
+search: Volkswagen Golf GTI Mk5 front || GTI;V,Mk5,2004,2005,2006,2007,2008,Edition 30 || interior,engine,rear,Heck,Innenraum,Motor,Mk6,VI,Mk4,Mk7,white,Candy,black,silver
+search: VW Golf 8 GTI || GTI;VIII,Mk8,8,2020,2021,2022,2023,2024,2025,Clubsport;red,rot,Kings,blue,blau,Atlantic,green,grün,yellow,orange || interior,engine,rear,Heck,Innenraum,Motor,Mk7,VII,Mk5,racecar
+search: Volkswagen Golf GTI Mk8 front || GTI;VIII,Mk8,8,2020,2021,2022,2023,2024,2025,Clubsport,CD1 || interior,engine,rear,Heck,Innenraum,Motor,Mk7,VII,grey,gray,white,black,silver
