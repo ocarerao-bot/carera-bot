@@ -1,5 +1,5 @@
 {
- "next": 35,
+ "next": 36,
  "used": [
   "File:'04-'06 Jeep Wrangler TJ Convertible (Orange Julep).jpg",
   "File:-01 ITALY Fiat Panda 1980 ( 141) in snow in Milan.JPG",
@@ -36,6 +36,7 @@
   "File:1984 Toyota Celica Supra 2.8i.jpg",
   "File:1985 BMW M5.jpg",
   "File:1985 Mazda 323 (BD Series 2) Deluxe 5-door hatchback (2010-06-07).jpg",
+  "File:1985 Renault 4 GTL front.jpg",
   "File:1986 Range Rover Classic 3.5 V8 (40154381300).jpg",
   "File:1990 Mercedes-Benz W460 300 GD, front left, Motul Trans Sport Show 2024, 05-25-2024.jpg",
   "File:1990 Toyota Celica (T180) - China (49350533272).jpg",
@@ -242,6 +243,13 @@
   "File:Range Rover Classic 2-door in Astral Silver, front left.jpg",
   "File:Range Rover L460 HSE Belgravia Green Metallic - front.jpg",
   "File:Red and white Volkswagen Type 2 (T1) bus - front view - annual 'Busjesdag' vintage VAG gathering at the Rijtuigenloods, Amersfoort, Netherlands.jpg",
+  "File:Renault 4 (Bauzeit 1967-1974 r).JPG",
+  "File:Renault 4 E-Tech Electric Auto Zuerich 2025 DSC 3350.jpg",
+  "File:Renault 4 E-Tech Electric Automesse Ludwigsburg 2025 DSC 2620.jpg",
+  "File:Renault 4 E-Tech Electric DSC 2688.jpg",
+  "File:Renault 4 GTL \"Clan\" (12752168714).jpg",
+  "File:Renault 4 GTL (1).jpg",
+  "File:Renault 4, Heck (Bauzeit 1967-1974 r).JPG",
   "File:Renault 5 E-Tech 162931.jpg",
   "File:Renault 5 E-Tech Electric DSC 7169.jpg",
   "File:Renault 5 E-Tech Rolland Garros.jpg",
@@ -315,5 +323,5 @@
   "File:Willys-Overland CJ-2A.jpg",
   "File:Würgauer Bergrennen Porsche 911-20220911-RM-115032.jpg"
  ],
- "last": "2026-12-06"
+ "last": "2026-12-07"
 }
