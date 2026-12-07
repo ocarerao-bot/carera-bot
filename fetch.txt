@@ -1,7 +1,15 @@
-dir: golfgti1
-search: VW Golf I GTI || GTI;I,1,Mk1,Typ 17,Type 17,1976,1977,1978,1979,1980,1981,1982,1983 || interior,engine,rear,Heck,Innenraum,Motor,Mk2,II,Cabriolet,Cabrio,Caddy,racecar,rally,Jetta,Scirocco
-search: Volkswagen Golf 1 GTI || GTI;1,I,Mk1,1976,1977,1978,1979,1980,1981,1982,1983,Pirelli || interior,engine,rear,Heck,Innenraum,Motor,Mk2,II,Cabriolet,Cabrio,Caddy,rally,Jetta,Scirocco
-search: Golf GTI Mk1 red || GTI;Mk1,MK1,I,1;red,rot,Mars,rouge || interior,engine,rear,Heck,Innenraum,Motor,Mk2,II,Cabriolet,Cabrio,Caddy,rally
-search: Golf GTI 1978 || GTI;1976,1977,1978,1979,1980,1981 || interior,engine,rear,Heck,Innenraum,Motor,Mk2,II,Cabriolet,Cabrio,Caddy,rally,Jetta,Scirocco
-search: Volkswagen Golf Mk1 GTI front || GTI;Mk1,MK1,I,1,Mk I || interior,engine,rear,Heck,Innenraum,Motor,Mk2,II,Cabriolet,Cabrio,Caddy,rally,Jetta,Scirocco
-search: VW Golf GTI Typ 17 Oldtimer || GTI;17,Mk1,I,1,Oldtimer || interior,engine,rear,Heck,Innenraum,Motor,Mk2,II,Cabriolet,Cabrio,Caddy,rally
+dir: r4
+File:Renault 4 (Bauzeit 1967-1974 r).JPG
+File:1985 Renault 4 GTL front.jpg
+File:Renault 4 GTL "Clan" (12752168714).jpg
+File:Renault 4 GTL (1).jpg
+File:Renault 4 E-Tech Electric Auto Zuerich 2025 DSC 3350.jpg
+File:Renault 4 E-Tech Electric Automesse Ludwigsburg 2025 DSC 2620.jpg
+File:Renault 4 E-Tech Electric DSC 2688.jpg
+search: Renault 4 1962 || Renault 4,R4,4L;1961,1962,1963,1964,1965,1966,1967 || interior,engine,rear,Heck,Innenraum,Motor,Fourgonnette,F4,F6,van,E-Tech,Plein Air,rally,wreck
+search: Renault 4L red || 4L,R4,Renault 4;red,rouge,rot,Rouge || interior,engine,rear,Heck,Innenraum,Motor,Fourgonnette,F4,F6,van,E-Tech,rally,wreck
+search: Renault R4 blue || 4L,R4,Renault 4;blue,bleu,blau,Bleu || interior,engine,rear,Heck,Innenraum,Motor,Fourgonnette,F4,F6,van,E-Tech,rally,wreck
+search: Renault 4 GTL || GTL || interior,engine,rear,Heck,Innenraum,Motor,Fourgonnette,F4,F6,van,E-Tech,rally,wreck
+search: Renault 4 GTL red || GTL;red,rouge,rot,Rouge || interior,engine,rear,Heck,Innenraum,Motor,van,E-Tech
+search: Renault 4 E-Tech Electric || E-Tech,4 E-Tech || interior,engine,rear,Heck,Innenraum,Motor,Savane,Plein Sud,5 E-Tech,Scenic,Megane
+search: Renault 4 E-Tech front || 4 E-Tech;front,Front,2024,2025 || interior,rear,Heck,Innenraum,5 E-Tech,Scenic,Megane
