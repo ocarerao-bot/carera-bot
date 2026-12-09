@@ -1,6 +1,14 @@
-dir: hilux2
-search: Toyota Hilux RN10 || Hilux,Hi-Lux,RN10,RN11,RN12;1968,1969,1970,1971,1972,RN10,RN11,RN12,first,N10 || interior,engine,rear,Heck,Innenraum,Motor,wreck,8R
-search: Toyota Hi-Lux 1970 pickup || Hi-Lux,Hilux,HiLux;1968,1969,1970,1971,1972 || interior,engine,Innenraum,Motor,wreck,8R
-search: Toyota pickup 1971 || Toyota;1969,1970,1971,1972;pickup,Pickup,truck,Hilux,Hi-Lux || interior,engine,Innenraum,Motor,wreck,Land Cruiser,Stout,Crown,Corona,Corolla,8R
-search: Toyota Hilux 2002 blue || Hilux;blue,Blue,blau;1997,1998,1999,2000,2001,2002,2003,2004 || interior,engine,rear,Innenraum,Motor,wreck,police
-search: Toyota Hilux Tiger || Hilux Tiger,Tiger || interior,engine,rear,Innenraum,Motor,wreck,police
+dir: m3
+File:1988 BMW M3 EVO I.jpg
+File:BMW 850 CSI vs. BMW M3 Coupé E46 (5716855219).jpg
+File:BMW G80 M3 Competition M xDrive Toronto Red Metallic (1).jpg
+File:BMW M3 CSL (E46) - 2862705.jpg
+File:BMW M3 Competition (G80) Washington DC Metro Area, USA (1).jpg
+File:BMW M3 E30 gfos25.jpg
+File:BMW M3 E46 Coupe.JPG
+search: BMW M3 E30 red || M3;E30;red,Red,rot,Henna,Brillantrot,Misano || interior,engine,rear,Heck,Innenraum,Motor,wreck,DTM,race
+search: BMW M3 E30 || M3;E30 || interior,engine,rear,Heck,Innenraum,Motor,wreck,cabrio,Cabriolet
+search: BMW M3 E46 yellow || M3;E46;yellow,Yellow,gelb,Phoenix || interior,engine,rear,Heck,Innenraum,Motor,wreck,race,GTR
+search: BMW M3 E46 blue || M3;E46;blue,Blue,blau,Laguna,Estoril || interior,engine,rear,Heck,Innenraum,Motor,wreck,race,GTR
+search: BMW M3 G80 green || M3;G80;green,Green,grün,Isle of Man || interior,engine,rear,Heck,Innenraum,Motor,wreck,race,Touring
+search: BMW M3 G80 || M3;G80 || interior,engine,rear,Heck,Innenraum,Motor,wreck,race,M4
