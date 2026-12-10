@@ -1,17 +1,7 @@
-dir: f150
-File:1948 Ford F-1 Panel, front right, 06-08-2024.jpg
-File:1949 Ford F-1 panel truck HGR MD2.jpg
-File:1999 Ford F-150 Lariat SuperCab 6.5' Styleside, front left, 06-15-2025.jpg
-File:2003 Ford F-150 XLT SuperCab Flareside 4x4 with XLT Sport Group, front left, 03-30-2023.jpg
-File:2021 Ford F-150 (fourteenth generation) front view 02.png
-File:2024 Ford F-150 King Ranch front view.jpg
-File:2024 Ford F-150 Lariat front view.jpg
-File:Ford F-150 XLT 1997 (52990149695).jpg
-search: Ford F-1 pickup 1948 || F-1,F1;pickup,Pickup,truck,Truck || interior,engine,rear,panel,Panel,dash,wreck
-search: 1950 Ford F-1 pickup || F-1,F1;1948,1949,1950,1951,1952 || interior,engine,rear,panel,Panel,dash,wreck
-search: 1951 Ford F1 pickup red || F1,F-1;red,Red || interior,engine,rear,panel,Panel,dash
-search: Ford F-150 1998 || F-150,F150;1997,1998,1999,2000,2001,2002,2003 || interior,engine,rear,dash,wreck,Lightning,Heritage,2004
-search: Ford F-150 tenth generation red || F-150,F150;red,Red,Toreador || interior,engine,rear,dash,wreck
-search: Ford F-150 2021 blue || F-150,F150;2021,2022,2023;blue,Blue || interior,engine,rear,dash,Lightning,Raptor
-search: Ford F-150 2022 red || F-150,F150;2021,2022,2023,2024;red,Red,Rapid || interior,engine,rear,dash,Raptor
-search: Ford F-150 Lightning 2022 || Lightning;F-150,F150 || interior,engine,rear,dash,charging,Charging
+dir: f150b
+search: Ford F-150 2021 green || F-150,F150;2021,2022,2023,2024;green,Green || interior,engine,rear,dash,Raptor,Lightning
+search: Ford F-150 2022 orange || F-150,F150;2021,2022,2023,2024;orange,Orange || interior,engine,rear,dash,Lightning
+search: Ford F-150 Rapid Red 2021 || F-150,F150;Rapid Red,red,Red || interior,engine,rear,dash,Lightning
+search: Ford F-150 1999 green || F-150,F150;1997,1998,1999,2000,2001,2002,2003;green,Green || interior,engine,rear,dash,Lightning
+search: Ford F-150 2000 blue || F-150,F150;1997,1998,1999,2000,2001,2002,2003;blue,Blue || interior,engine,rear,dash,Lightning
+search: Ford F-150 Harley-Davidson 2002 || F-150,F150;Harley || interior,engine,rear,dash
