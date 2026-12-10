@@ -1,14 +1,17 @@
-dir: m3
-File:1988 BMW M3 EVO I.jpg
-File:BMW 850 CSI vs. BMW M3 Coupé E46 (5716855219).jpg
-File:BMW G80 M3 Competition M xDrive Toronto Red Metallic (1).jpg
-File:BMW M3 CSL (E46) - 2862705.jpg
-File:BMW M3 Competition (G80) Washington DC Metro Area, USA (1).jpg
-File:BMW M3 E30 gfos25.jpg
-File:BMW M3 E46 Coupe.JPG
-search: BMW M3 E30 red || M3;E30;red,Red,rot,Henna,Brillantrot,Misano || interior,engine,rear,Heck,Innenraum,Motor,wreck,DTM,race
-search: BMW M3 E30 || M3;E30 || interior,engine,rear,Heck,Innenraum,Motor,wreck,cabrio,Cabriolet
-search: BMW M3 E46 yellow || M3;E46;yellow,Yellow,gelb,Phoenix || interior,engine,rear,Heck,Innenraum,Motor,wreck,race,GTR
-search: BMW M3 E46 blue || M3;E46;blue,Blue,blau,Laguna,Estoril || interior,engine,rear,Heck,Innenraum,Motor,wreck,race,GTR
-search: BMW M3 G80 green || M3;G80;green,Green,grün,Isle of Man || interior,engine,rear,Heck,Innenraum,Motor,wreck,race,Touring
-search: BMW M3 G80 || M3;G80 || interior,engine,rear,Heck,Innenraum,Motor,wreck,race,M4
+dir: f150
+File:1948 Ford F-1 Panel, front right, 06-08-2024.jpg
+File:1949 Ford F-1 panel truck HGR MD2.jpg
+File:1999 Ford F-150 Lariat SuperCab 6.5' Styleside, front left, 06-15-2025.jpg
+File:2003 Ford F-150 XLT SuperCab Flareside 4x4 with XLT Sport Group, front left, 03-30-2023.jpg
+File:2021 Ford F-150 (fourteenth generation) front view 02.png
+File:2024 Ford F-150 King Ranch front view.jpg
+File:2024 Ford F-150 Lariat front view.jpg
+File:Ford F-150 XLT 1997 (52990149695).jpg
+search: Ford F-1 pickup 1948 || F-1,F1;pickup,Pickup,truck,Truck || interior,engine,rear,panel,Panel,dash,wreck
+search: 1950 Ford F-1 pickup || F-1,F1;1948,1949,1950,1951,1952 || interior,engine,rear,panel,Panel,dash,wreck
+search: 1951 Ford F1 pickup red || F1,F-1;red,Red || interior,engine,rear,panel,Panel,dash
+search: Ford F-150 1998 || F-150,F150;1997,1998,1999,2000,2001,2002,2003 || interior,engine,rear,dash,wreck,Lightning,Heritage,2004
+search: Ford F-150 tenth generation red || F-150,F150;red,Red,Toreador || interior,engine,rear,dash,wreck
+search: Ford F-150 2021 blue || F-150,F150;2021,2022,2023;blue,Blue || interior,engine,rear,dash,Lightning,Raptor
+search: Ford F-150 2022 red || F-150,F150;2021,2022,2023,2024;red,Red,Rapid || interior,engine,rear,dash,Raptor
+search: Ford F-150 Lightning 2022 || Lightning;F-150,F150 || interior,engine,rear,dash,charging,Charging
