@@ -1,7 +1,16 @@
-dir: f150b
-search: Ford F-150 2021 green || F-150,F150;2021,2022,2023,2024;green,Green || interior,engine,rear,dash,Raptor,Lightning
-search: Ford F-150 2022 orange || F-150,F150;2021,2022,2023,2024;orange,Orange || interior,engine,rear,dash,Lightning
-search: Ford F-150 Rapid Red 2021 || F-150,F150;Rapid Red,red,Red || interior,engine,rear,dash,Lightning
-search: Ford F-150 1999 green || F-150,F150;1997,1998,1999,2000,2001,2002,2003;green,Green || interior,engine,rear,dash,Lightning
-search: Ford F-150 2000 blue || F-150,F150;1997,1998,1999,2000,2001,2002,2003;blue,Blue || interior,engine,rear,dash,Lightning
-search: Ford F-150 Harley-Davidson 2002 || F-150,F150;Harley || interior,engine,rear,dash
+dir: nsx
+File:Honda E-NA1 NSX (24091415143).jpg
+File:Honda NSX (4AA-NC1) front.jpg
+File:Honda NSX (NA1) front.JPG
+File:Honda NSX Type R (NA1) front.JPG
+File:Honda NSX Type T (NA2) used as a marshal car of SUZUKA CIRCUIT (1).JPG
+File:The frontview of Honda NSX (4AA-NC1).jpg
+File:The frontview of Honda NSX (CAA-NC1).jpg
+search: Honda NSX NA1 red || NSX;red,Red,Formula || interior,engine,rear,dash,NC1,2016,2017,Concept,Lego
+search: Honda NSX NA1 yellow || NSX;yellow,Yellow || interior,engine,rear,dash,NC1,2016,2017,Concept,Lego
+search: Acura NSX 1991 || NSX;1990,1991,1992,1993,1994 || interior,engine,rear,dash,Concept,Lego
+search: Honda NSX NA2 2002 || NSX;NA2,2002,2003,2004,2005 || interior,engine,rear,dash,Concept,Lego
+search: Acura NSX 2002 blue || NSX;2002,2003,2004,2005,blue,Blue || interior,engine,rear,dash,Concept,Lego
+search: Honda NSX NC1 orange || NSX;NC1,2016,2017,2018,2019,2020,2021,2022;orange,Orange,Thermal || interior,engine,rear,dash,Concept
+search: Acura NSX 2017 blue || NSX;2016,2017,2018,2019,2020,2021,2022,NC1;blue,Blue,Nouvelle || interior,engine,rear,dash,Concept
+search: Acura NSX 2017 red || NSX;2016,2017,2018,2019,2020,2021,2022,NC1;red,Red,Valencia,Curva || interior,engine,rear,dash,Concept
