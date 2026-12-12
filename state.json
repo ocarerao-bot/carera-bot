@@ -1,5 +1,5 @@
 {
- "next": 40,
+ "next": 41,
  "used": [
   "File:'04-'06 Jeep Wrangler TJ Convertible (Orange Julep).jpg",
   "File:-01 ITALY Fiat Panda 1980 ( 141) in snow in Milan.JPG",
@@ -55,6 +55,7 @@
   "File:1994 Range Rover Classic County LWB V8, front left, 06-02-2024.jpg",
   "File:1994 Volkswagen Corrado VR6 (86598).jpg",
   "File:1995 Ford Mustang convertible, front left, 08-06-2023.jpg",
+  "File:1996 Audi A6 2.5 TDI SE Avant.jpg",
   "File:1996 Honda Civic (EK) GLi hatchback (24836306052).jpg",
   "File:1997 Mazda MX-5 NA softtop convertible in Montego Blue Mica, front right.jpg",
   "File:1998 Honda Civic EJ-EK (cropped).jpg",
@@ -98,11 +99,17 @@
   "File:2024 Honda Civic Type R FL5 in Championship White, front left, 06-30-2024.jpg",
   "File:2024 Toyota Land Cruiser 250 VX in Platinum White Pearl Mica, front left.jpg",
   "File:8R engine in a 1971 Toyota Hilux.jpg",
+  "File:Audi 100 C1 LS Front.jpg",
+  "File:Audi 100 Coupé S (C1) – Frontansicht, 27. April 2011, Velbert.jpg",
+  "File:Audi 100 LS Cabriolet Karmann Gen1 C1.F104 1968-1976 frontright 2011-06-04 A.jpg",
   "File:Audi 80 LS, Bj. 1973 (2016-05-01).JPG",
   "File:Audi A4 B5 Avant front 20080121.jpg",
   "File:Audi A4 B5 Avant front 20080517.jpg",
   "File:Audi A4 S line Package (B9) front.JPG",
   "File:Audi A4 sedan 1.8T quattro (B5) front.JPG",
+  "File:Audi A6 Allroad Quattro C8 1X7A0302.jpg",
+  "File:Audi A6 C4 Avant front 20071002.jpg",
+  "File:Audi-A6-C4.jpg",
   "File:BMW 3 SERIES (E46) China (1).jpg",
   "File:BMW 3 SERIES LWB SEDAN (G20) China (51).jpg",
   "File:BMW 323 E21 1X7A0260.jpg",
@@ -137,6 +144,8 @@
   "File:Chevrolet Corvette C5, Orillia car show 2026.jpg",
   "File:Chevrolet Corvette Convertible (C1) '53 (1).jpg",
   "File:Chevrolet Corvette Stingray (C8) Washington DC Metro Area, USA (1).jpg",
+  "File:DSC06194 Audi A6, Bundespolizei Österreich, Front Left, 2023-10.jpg",
+  "File:DSC06243 Audi A6, Bundespolizei Österreich, Front Left, 2023-10.jpg",
   "File:Detmold - 2016-08-27 - Porsche 911 BJ 1972 (03).jpg",
   "File:Fiat Grande Panda E DSC 8694.jpg",
   "File:Fiat Grande Panda Hybrid 2025 Front 1 (cropped).jpg",
@@ -359,5 +368,5 @@
   "File:Willys-Overland CJ-2A.jpg",
   "File:Würgauer Bergrennen Porsche 911-20220911-RM-115032.jpg"
  ],
- "last": "2026-12-11"
+ "last": "2026-12-12"
 }
