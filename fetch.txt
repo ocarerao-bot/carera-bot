@@ -1,16 +1,7 @@
-dir: a6
-File:Audi 100 C1 LS Front.jpg
-File:Audi 100 Coupé S (C1) – Frontansicht, 27. April 2011, Velbert.jpg
-File:1996 Audi A6 2.5 TDI SE Avant.jpg
-File:Audi A6 C4 Avant front 20071002.jpg
-File:Audi-A6-C4.jpg
-File:Audi A6 Allroad Quattro C8 1X7A0302.jpg
-search: Audi 100 C1 red || Audi;100;C1,1968,1969,1970,1971,1972,1973,1974,1975,LS,GL || interior,engine,rear,dash,Coupe,Coupé,Cabriolet,Heck
-search: Audi 100 LS 1970 || Audi;100;1968,1969,1970,1971,1972,1973,1974,LS,GL,C1 || interior,engine,rear,dash,Heck,C2,C3,Avant
-search: Audi 100 C1 green orange yellow || Audi;100;C1;green,Green,orange,Orange,yellow,Yellow,gelb,grün,red,Red,rot,blue,Blue || interior,engine,rear,dash
-search: Audi A6 C4 sedan || Audi;A6;C4,1994,1995,1996,1997 || interior,engine,rear,dash,Heck,C5,C6,C7,C8
-search: Audi A6 C4 red green blue || Audi;A6;C4;red,Red,green,Green,blue,Blue,rot,grün,blau || interior,engine,rear,dash
-search: Audi S6 C4 || Audi;S6;C4,1994,1995,1996,1997,Plus || interior,engine,rear,dash
-search: Audi A6 C8 sedan blue || Audi;A6;C8,2018,2019,2020,2021,2022,2023;blue,Blue,Firmament,Navarra,Ultra || interior,engine,rear,dash,Heck,e-tron
-search: Audi A6 C8 red || Audi;A6;C8,2018,2019,2020,2021,2022,2023;red,Red,Tango,Matador || interior,engine,rear,dash,Heck,e-tron
-search: Audi A6 C8 green || Audi;A6;C8,2018,2019,2020,2021,2022,2023;green,Green,District,Tioman || interior,engine,rear,dash,Heck,e-tron
+dir: a6b
+search: Audi A6 C8 || A6;C8 || interior,engine,rear,Rear,dash,Heck,e-tron,allroad,Allroad,police,Polizei,Bundespolizei
+search: Audi A6 Limousine 2018 || A6;2018,2019,2020,Limousine,sedan,Sedan || interior,engine,rear,Rear,dash,Heck,e-tron,C4,C5,C6,C7,police,Polizei
+search: Audi A6 45 TFSI || A6;TFSI,TDI;2018,2019,2020,2021,2022,2023,C8 || interior,engine,rear,Rear,dash,Heck,e-tron,C7,C6
+search: Audi S6 C8 || S6;C8,2019,2020,2021,2022 || interior,engine,rear,Rear,dash,Heck
+search: Audi A6 Avant C8 || A6;Avant;C8,2018,2019,2020,2021,2022,2023 || interior,engine,rear,Rear,dash,Heck,allroad,Allroad,police,Polizei
+search: Audi 100 1969 || Audi;100;1968,1969,1970,1971,1972,1973,1974,1975,1976 || interior,engine,rear,Rear,dash,Heck,Coupé,Coupe,Cabriolet,C2,C3
