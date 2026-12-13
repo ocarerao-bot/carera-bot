@@ -1,7 +1,16 @@
-dir: a6b
-search: Audi A6 C8 || A6;C8 || interior,engine,rear,Rear,dash,Heck,e-tron,allroad,Allroad,police,Polizei,Bundespolizei
-search: Audi A6 Limousine 2018 || A6;2018,2019,2020,Limousine,sedan,Sedan || interior,engine,rear,Rear,dash,Heck,e-tron,C4,C5,C6,C7,police,Polizei
-search: Audi A6 45 TFSI || A6;TFSI,TDI;2018,2019,2020,2021,2022,2023,C8 || interior,engine,rear,Rear,dash,Heck,e-tron,C7,C6
-search: Audi S6 C8 || S6;C8,2019,2020,2021,2022 || interior,engine,rear,Rear,dash,Heck
-search: Audi A6 Avant C8 || A6;Avant;C8,2018,2019,2020,2021,2022,2023 || interior,engine,rear,Rear,dash,Heck,allroad,Allroad,police,Polizei
-search: Audi 100 1969 || Audi;100;1968,1969,1970,1971,1972,1973,1974,1975,1976 || interior,engine,rear,Rear,dash,Heck,Coupé,Coupe,Cabriolet,C2,C3
+dir: ds
+File:1969 Citroën DS (US-spec; front).jpg
+File:1973 Citroën DS 23 IE Pallas.jpg
+File:1989 Citroen XM Nuccio Bertone.jpg
+File:1992 Citroën XM Vitesse in Emerald Green, front left.jpg
+File:1992 Citroën XM Vitesse in Emerald Green, front right.jpg
+File:2021 DS 9 Performance Line Plus E-Tense.jpg
+File:2021 DS 9 Rivoli + E-Tense PHEV Auto.jpg
+File:2022 DS 9 Rivoli Plus E-Tense PHEV - 1598cc 1.6 (225PS) Petrol Hybrid - Black - 05-2023, Front.jpg
+File:Citroën DS 21 27 Quai Anatole France license plate blanked 2012-06-02 cropped.jpg
+search: Citroën DS 21 || DS;21,19,23,20;Citroën,Citroen || interior,engine,rear,Rear,dash,Heck,cabriolet,Cabriolet,Break,break,ID,Safari,hearse,DS3,DS4,DS5,DS 3,DS 4,DS 5,DS7,DS 7
+search: Citroën DS red || DS;Citroën,Citroen;red,rouge,Red,Rouge,yellow,jaune,Yellow,blue,bleu,Blue,green,Green,vert || interior,engine,rear,Rear,dash,cabriolet,Cabriolet,Break,Safari,DS3,DS4,DS5,DS 3,DS 4,DS 5,DS7,DS 7
+search: Citroën XM || XM;Citroën,Citroen || interior,engine,rear,Rear,dash,Heck,Break,break,Estate,estate,Tissier
+search: Citroën XM V6 || XM;V6,Exclusive,Vitesse,Pallas,1990,1991,1993,1994 || interior,engine,rear,Rear,dash,Heck,Break,break,Estate
+search: DS 9 E-Tense || DS 9,DS9;E-Tense,Rivoli,Opera,2021,2022,2023 || interior,engine,rear,Rear,dash,Heck,DS 7,DS 4,DS 3
+search: DS 9 Geneva 2020 || DS 9,DS9 || interior,engine,rear,Rear,dash,Heck,DS 7,DS 4,DS 3
