@@ -1,5 +1,5 @@
 {
- "next": 42,
+ "next": 43,
  "used": [
   "File:'04-'06 Jeep Wrangler TJ Convertible (Orange Julep).jpg",
   "File:-01 ITALY Fiat Panda 1980 ( 141) in snow in Milan.JPG",
@@ -23,6 +23,9 @@
   "File:1969 Citroën DS (US-spec; front).jpg",
   "File:1970 Nissan SKYLINE 2000 GT-R (KPGC10) front.JPG",
   "File:1970 toyota land cruiser fj40 (reverse).jpg",
+  "File:1971 Datsun 240Z 5.jpg",
+  "File:1972 Datsun 240Z S30 from front.jpg",
+  "File:1972 Datsun 240Z S30.jpg",
   "File:1972 Renault 5 1.0 TL (53779834213).jpg",
   "File:1972 Renault 5, GIMS 2024, Le Grand-Saconnex (GIMS0064-2).jpg",
   "File:1973 Citroën DS 23 IE Pallas.jpg",
@@ -101,6 +104,7 @@
   "File:2022 DS 9 Rivoli Plus E-Tense PHEV - 1598cc 1.6 (225PS) Petrol Hybrid - Black - 05-2023, Front.jpg",
   "File:2023 Audi A4 B9 Avant Allroad - front exterior view.jpg",
   "File:2023 Audi A4 B9 Avant Allroad left front exterior view.jpg",
+  "File:2023 Nissan Z RZ34 in Granite Black, front left, 05-05-2024.jpg",
   "File:2023 Opel Corsa F IMG 8800.jpg",
   "File:2024 Ford F-150 King Ranch front view.jpg",
   "File:2024 Ford F-150 Lariat front view.jpg",
@@ -247,6 +251,9 @@
   "File:Moscow car show 2026-08-01 Range Rover Classic 13.jpg",
   "File:Moscow, Volkswagen Scirocco III white, Aug 2025 04.jpg",
   "File:Nationale oldtimerdag Zandvoort 2010, 1972 PORSCHE 911 T, DR-94-25 pic1.JPG",
+  "File:Nissan 300ZX (Z32) Washington DC Metro Area, USA (1).jpg",
+  "File:Nissan Fairlady Z NISMO (RZ34) (front three-quarter view) in Osaka, Japan.jpg",
+  "File:Nissan Fairlady Z version ST (RZ34) front.jpg",
   "File:Nissan GT-R R35 2018 (1).jpg",
   "File:Nissan GT-R T-spec (R35), 2021, left-front.jpg",
   "File:Nissan KPGC10 Skyline 2000GT-R (23102212402).jpg",
@@ -254,6 +261,8 @@
   "File:Nissan Skyline GT-R R34 V-Spec White - front.jpg",
   "File:Nissan Skyline R34 GT-R GF-BNR34 White (1).jpg",
   "File:Nissan Skyline R34 in Nevinnomyssk (front) 01.jpg",
+  "File:Nissan Z32 300ZX (IMSA 300ZX GTS-1) (No.75) (23100111355).jpg",
+  "File:Nissan Z32 300ZX T-Bar Roof 2＋2 (23100111055).jpg",
   "File:Opel Astra F COOL edition 1996.jpg",
   "File:Opel Astra F front 20071019.jpg",
   "File:Opel Astra L GSe IMG 8192.jpg",
@@ -377,5 +386,5 @@
   "File:Willys-Overland CJ-2A.jpg",
   "File:Würgauer Bergrennen Porsche 911-20220911-RM-115032.jpg"
  ],
- "last": "2026-12-13"
+ "last": "2026-12-14"
 }
