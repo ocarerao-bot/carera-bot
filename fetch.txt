@@ -1,5 +1,4 @@
 dir: prius3
-File:2010 Toyota Prius III -- 10-28-2009.jpg
 search: 2010 Toyota Prius front || Prius; 2009,2010,2011 || rear,interior,engine,Rear,Akku,taxi,police,Taxi,NHW20,Prius v,Prius c,dashboard
 search: Toyota Prius III Frontansicht || Prius; III,Frontansicht,2009,2010,2011 || rear,Heck,interior,engine,Facelift
 search: 2011 Toyota Prius red || Prius; 2010,2011,2012,2013 || rear,interior,engine,Rear,Prius v,Prius c,NHW20,taxi,Taxi
