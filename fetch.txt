@@ -1,9 +1,8 @@
-dir: prius2
-search: 2010 Toyota Prius front || Prius; 2009,2010,2011,2012,2013,2014,2015,ZVW30,XW30 || rear,interior,engine,Rear,Akku,taxi,police,v,c,NHW20,Silver
-search: Toyota Prius III Facelift Frontansicht || Prius; III,Frontansicht,2009,2010,2011,2012,2013 || rear,Heck,interior,engine,II,IV
-search: Toyota Prius Solar 2010 Barcelona Red Metallic || Prius; Red,red,rot,rouge,Barcelona || rear,interior,engine,Rear,NHW20
-search: Toyota Prius Blue Ribbon Metallic 2010 || Prius; Blue,blue,blau || rear,interior,engine,Rear,NHW20
-search: Toyota Prius Hybrid IAA Geneva 2009 || Prius; 2009,Geneva,IAA,Genève || rear,interior,engine,Rear
-search: Toyota Prius S ZVW30 Japan || Prius; ZVW30,DAA-ZVW30 || rear,interior,engine,Rear,NHW20
-search: Toyota Prius 2023 red || Prius; 2023,2024,2025 || rear,interior,engine,Rear,Silver,XW50
-search: Toyota Prius PHEV Z MXWH61 || Prius; MXWH60,MXWH61,MXWH65,PHEV || rear,interior,engine,Rear,XW50,ZVW52,ZVW35
+dir: prius3
+File:2010 Toyota Prius III -- 10-28-2009.jpg
+search: 2010 Toyota Prius front || Prius; 2009,2010,2011 || rear,interior,engine,Rear,Akku,taxi,police,Taxi,NHW20,Prius v,Prius c,dashboard
+search: Toyota Prius III Frontansicht || Prius; III,Frontansicht,2009,2010,2011 || rear,Heck,interior,engine,Facelift
+search: 2011 Toyota Prius red || Prius; 2010,2011,2012,2013 || rear,interior,engine,Rear,Prius v,Prius c,NHW20,taxi,Taxi
+search: Toyota Prius ZVW30 front || Prius; ZVW30,XW30,30 || rear,interior,engine,Rear,NHW20
+search: Toyota Prius i-Tech 2012 || Prius; i-Tech,ZVW30R,Liftback,liftback,hatchback || rear,interior,engine,Rear,NHW20,XW50,ZVW50
+search: Toyota Prius Blue 2012 || Prius; 2009,2010,2011,2012,2013,2014 || rear,interior,engine,Rear,Prius v,Prius c,taxi,Taxi,police
