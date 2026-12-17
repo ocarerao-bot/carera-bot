@@ -1,15 +1,9 @@
-dir: prius
-File:23 Toyota Prius (XW60) 1.jpg
-File:Toyota Prius (XW30) Hybrid Front.jpg
-File:Toyota Prius (XW30) Washington DC Metro Area, USA (1).jpg
-File:Toyota Prius HEV XLE XW60 Silver Metallic (15).jpg
-File:Toyota Prius HEV XLE XW60 Silver Metallic (2).jpg
-search: Toyota Prius NHW10 || Prius; NHW10,1997,1998,XW10,First,first || rear,interior,engine,Rear
-search: Toyota Prius first generation front 1997 || Prius; NHW10,NHW11,XW10,XW11,1997,1998,1999,2000,2001,2002 || rear,interior,engine,Rear,dashboard
-search: Toyota Prius NHW11 front red || Prius; NHW11,2001,2002,2003,XW11 || rear,interior,engine,Rear
-search: Toyota Prius XW30 red front || Prius; XW30,ZVW30,2009,2010,2011,2012 || rear,interior,engine,Rear,Akku,taxi,police
-search: Toyota Prius ZVW30 blue || Prius; ZVW30,XW30,2010 || rear,interior,engine,Rear,Akku
-search: Toyota Prius NHW20 front || Prius; NHW20,XW20,2004,2005,2006,2007 || rear,interior,engine,Rear,taxi,police
-search: Toyota Prius XW60 red front || Prius; XW60,2023,2024,2025 || rear,interior,engine,Rear,Silver
-search: Toyota Prius 2023 PHEV front || Prius; 2023,2024,2025,2026,XW60,MXWH60,MXWH65 || rear,interior,engine,Rear,Silver
-search: Toyota Prius Prime SE XSE XW60 || Prius; XW60,XSE,Prime || rear,interior,engine,Rear,XW50,2017,2018,2019
+dir: prius2
+search: 2010 Toyota Prius front || Prius; 2009,2010,2011,2012,2013,2014,2015,ZVW30,XW30 || rear,interior,engine,Rear,Akku,taxi,police,v,c,NHW20,Silver
+search: Toyota Prius III Facelift Frontansicht || Prius; III,Frontansicht,2009,2010,2011,2012,2013 || rear,Heck,interior,engine,II,IV
+search: Toyota Prius Solar 2010 Barcelona Red Metallic || Prius; Red,red,rot,rouge,Barcelona || rear,interior,engine,Rear,NHW20
+search: Toyota Prius Blue Ribbon Metallic 2010 || Prius; Blue,blue,blau || rear,interior,engine,Rear,NHW20
+search: Toyota Prius Hybrid IAA Geneva 2009 || Prius; 2009,Geneva,IAA,Genève || rear,interior,engine,Rear
+search: Toyota Prius S ZVW30 Japan || Prius; ZVW30,DAA-ZVW30 || rear,interior,engine,Rear,NHW20
+search: Toyota Prius 2023 red || Prius; 2023,2024,2025 || rear,interior,engine,Rear,Silver,XW50
+search: Toyota Prius PHEV Z MXWH61 || Prius; MXWH60,MXWH61,MXWH65,PHEV || rear,interior,engine,Rear,XW50,ZVW52,ZVW35
