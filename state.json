@@ -1,5 +1,5 @@
 {
- "next": 45,
+ "next": 46,
  "used": [
   "File:'04-'06 Jeep Wrangler TJ Convertible (Orange Julep).jpg",
   "File:-01 ITALY Fiat Panda 1980 ( 141) in snow in Milan.JPG",
@@ -112,6 +112,7 @@
   "File:2024 Ford F-150 Lariat front view.jpg",
   "File:2024 Honda Civic Type R FL5 in Championship White, front left, 06-30-2024.jpg",
   "File:2024 Toyota Land Cruiser 250 VX in Platinum White Pearl Mica, front left.jpg",
+  "File:23 Toyota Prius (XW60) 1.jpg",
   "File:8R engine in a 1971 Toyota Hilux.jpg",
   "File:Audi 100 C1 LS Front.jpg",
   "File:Audi 100 Coupé S (C1) – Frontansicht, 27. April 2011, Velbert.jpg",
@@ -302,6 +303,7 @@
   "File:Porsche 911 - 2.7 Coupé-P6280136.jpg",
   "File:Porsche 911 T, Bj. 1972, front (2013-05-04 Sp).JPG",
   "File:Porsche 991 GT3 with touring package 1X7A0365.jpg",
+  "File:Prius PHV XW30 Akku.JPG",
   "File:Range Rover (L460) Washington DC Metro Area, USA (1).jpg",
   "File:Range Rover Classic 2-Door at Legendy 2018 in Prague.jpg",
   "File:Range Rover Classic 2-door in Astral Silver, front left.jpg",
@@ -356,6 +358,10 @@
   "File:Toyota Land Cruiser (FJ40) front.JPG",
   "File:Toyota Land Cruiser 100 50th Anniversary front.JPG",
   "File:Toyota Land Cruiser 250 ZX First Edition rear.jpg",
+  "File:Toyota Prius (XW30) Hybrid Front.jpg",
+  "File:Toyota Prius (XW30) Washington DC Metro Area, USA (1).jpg",
+  "File:Toyota Prius HEV XLE XW60 Silver Metallic (15).jpg",
+  "File:Toyota Prius HEV XLE XW60 Silver Metallic (2).jpg",
   "File:Tuned Mercedes-Benz E 320 (W210) front.jpg",
   "File:Tuned Nissan GT-R (DBA-R35) front.jpg",
   "File:Tuned Toyota Supra (A80) front.JPG",
@@ -396,5 +402,5 @@
   "File:Willys-Overland CJ-2A.jpg",
   "File:Würgauer Bergrennen Porsche 911-20220911-RM-115032.jpg"
  ],
- "last": "2026-12-16"
+ "last": "2026-12-17"
 }
