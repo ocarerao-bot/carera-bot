@@ -14,6 +14,12 @@ Goal of every run: from the bot's *car of the day* make **two finished videos**
 other format.** If a price is hard to find, research harder (period brochures/price lists, period road tests,
 de/fr/it/ja Wikipedia, ADAC/Autobild/classic price guides, archive.org). If one era really has no verifiable price,
 pick another generation of the same model that has one. Never invent prices.
+**Colours = the brand's REAL factory colours (user, 2026-12-18, BMW 5 Series):** pick a named, period-correct factory
+colour of that make/generation (e.g. BMW: E12 Inka Orange / Verona Red, E39 Avus Blue / Oxford Green, G60 Cape York
+Green / M Portimao Blue) and match its real shade (Cape York and Oxford are DARK greens, not bright green). Name the colours
+in the Telegram notes. **Glass check:** after the cut-out, zoom into the windscreen and side windows at full size –
+background seen through the glass (other cars, wheels, walls) must be tinted out (`tint_glass` polygons), and nothing
+from the background may stick to the car's outline.
 **Car order (user, 2026-12-05):** never the same brand on consecutive days and mix countries (DE/FR/IT/UK/JP/US…). `cars.json` is ordered that way from index 35 – if you add or move cars, keep it so.
 
 **Fixed voice openings (user, 2026-11-27) – ALWAYS, no exceptions:**
