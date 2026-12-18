@@ -1,7 +1,13 @@
-dir: prius3
-search: 2010 Toyota Prius front || Prius; 2009,2010,2011 || rear,interior,engine,Rear,Akku,taxi,police,Taxi,NHW20,Prius v,Prius c,dashboard
-search: Toyota Prius III Frontansicht || Prius; III,Frontansicht,2009,2010,2011 || rear,Heck,interior,engine,Facelift
-search: 2011 Toyota Prius red || Prius; 2010,2011,2012,2013 || rear,interior,engine,Rear,Prius v,Prius c,NHW20,taxi,Taxi
-search: Toyota Prius ZVW30 front || Prius; ZVW30,XW30,30 || rear,interior,engine,Rear,NHW20
-search: Toyota Prius i-Tech 2012 || Prius; i-Tech,ZVW30R,Liftback,liftback,hatchback || rear,interior,engine,Rear,NHW20,XW50,ZVW50
-search: Toyota Prius Blue 2012 || Prius; 2009,2010,2011,2012,2013,2014 || rear,interior,engine,Rear,Prius v,Prius c,taxi,Taxi,police
+dir: bmw5
+File:1974 BMW 520 (E12).jpg
+File:BMW 520 E12 (6947663643).jpg
+File:BMW E12 520 (16198515344).jpg
+File:BMW i5 (G60) Washington DC Metro Area, USA (1).jpg
+File:BMW i5 (G60) Washington DC Metro Area, USA (2).jpg
+File:BMW i5 (G60) Washington DC Metro Area, USA (4).jpg
+search: BMW E39 520i front || E39; 520,523,525,528,530,535,540 || rear,Heck,interior,engine,M5,Touring,touring,police,Polizei,taxi,Taxi
+search: BMW 5er E39 Limousine || E39; Limousine,sedan,Sedan,front,Front || rear,Heck,interior,engine,M5,Touring,touring,Polizei,Taxi
+search: BMW 528i E39 || E39,528i; 528,1996,1997,1998,1999 || rear,Heck,interior,engine,M5,Touring,touring
+search: BMW E12 front || E12; 518,520,525,528,1973,1974,1975,1976,1977 || rear,Heck,interior,engine,M535i
+search: BMW 5 Series G60 front || G60; 520,530,540,i5,G60 || rear,Heck,interior,Touring,touring,G61,M60
+search: BMW i5 eDrive40 || i5; eDrive40,eDrive,M60,G60 || rear,Heck,interior,Touring,touring,G61
