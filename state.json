@@ -1,5 +1,5 @@
 {
- "next": 46,
+ "next": 47,
  "used": [
   "File:'04-'06 Jeep Wrangler TJ Convertible (Orange Julep).jpg",
   "File:-01 ITALY Fiat Panda 1980 ( 141) in snow in Milan.JPG",
@@ -32,6 +32,7 @@
   "File:1973 Honda Civic - Honda Heritage Museum (Marysville, Ohio).jpg",
   "File:1973 Honda Civic Coupe (23433060569).jpg",
   "File:1974 Audi 80 LS.jpg",
+  "File:1974 BMW 520 (E12).jpg",
   "File:1978 Ford Fiesta 1.1 L.jpg",
   "File:1980 Mercedes-Benz W116 280SE Automatic, front right, 06-28-2024.jpg",
   "File:1980 Mercedes-Benz W116 280SE Automatic, rear right, 06-28-2024.jpg",
@@ -130,7 +131,9 @@
   "File:BMW 323 E21 1X7A0260.jpg",
   "File:BMW 325Ci (E46) Washington DC Metro Area, USA (1).jpg",
   "File:BMW 325i (E46) Washington DC Metro Area, USA (1).jpg",
+  "File:BMW 520 E12 (6947663643).jpg",
   "File:BMW 850 CSI vs. BMW M3 Coupé E46 (5716855219).jpg",
+  "File:BMW E12 520 (16198515344).jpg",
   "File:BMW E21 315 Wien 26 July 2020 JM (1).jpg",
   "File:BMW E21 Front.jpg",
   "File:BMW E28 M5 drifting 2.JPG",
@@ -151,6 +154,9 @@
   "File:BMW M5 E39.jpg",
   "File:BMW MINI COOPER (R50) at night front.JPG",
   "File:BMW MINI COOPER 3door E (J01) front.jpg",
+  "File:BMW i5 (G60) Washington DC Metro Area, USA (1).jpg",
+  "File:BMW i5 (G60) Washington DC Metro Area, USA (2).jpg",
+  "File:BMW i5 (G60) Washington DC Metro Area, USA (4).jpg",
   "File:Black Mercedes-Benz G 350d (W463) front.jpg",
   "File:Black Mercedes-Benz G350d (W463) front.jpg",
   "File:Chevrolet C5 Corvette Convertible (Orange Julep).jpg",
@@ -402,5 +408,5 @@
   "File:Willys-Overland CJ-2A.jpg",
   "File:Würgauer Bergrennen Porsche 911-20220911-RM-115032.jpg"
  ],
- "last": "2026-12-17"
+ "last": "2026-12-18"
 }
