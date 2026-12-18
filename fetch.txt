@@ -1,13 +1,7 @@
-dir: bmw5
-File:1974 BMW 520 (E12).jpg
-File:BMW 520 E12 (6947663643).jpg
-File:BMW E12 520 (16198515344).jpg
-File:BMW i5 (G60) Washington DC Metro Area, USA (1).jpg
-File:BMW i5 (G60) Washington DC Metro Area, USA (2).jpg
-File:BMW i5 (G60) Washington DC Metro Area, USA (4).jpg
-search: BMW E39 520i front || E39; 520,523,525,528,530,535,540 || rear,Heck,interior,engine,M5,Touring,touring,police,Polizei,taxi,Taxi
-search: BMW 5er E39 Limousine || E39; Limousine,sedan,Sedan,front,Front || rear,Heck,interior,engine,M5,Touring,touring,Polizei,Taxi
-search: BMW 528i E39 || E39,528i; 528,1996,1997,1998,1999 || rear,Heck,interior,engine,M5,Touring,touring
-search: BMW E12 front || E12; 518,520,525,528,1973,1974,1975,1976,1977 || rear,Heck,interior,engine,M535i
-search: BMW 5 Series G60 front || G60; 520,530,540,i5,G60 || rear,Heck,interior,Touring,touring,G61,M60
-search: BMW i5 eDrive40 || i5; eDrive40,eDrive,M60,G60 || rear,Heck,interior,Touring,touring,G61
+dir: bmw5b
+search: BMW E39 || E39 || rear,Heck,interior,engine,Touring,touring,Polizei,Taxi,M5,dashboard,Motor
+search: BMW 5 Series E39 sedan || E39 || rear,Heck,interior,engine,Touring,touring,Polizei,Taxi,M5,dashboard,Motor
+search: BMW 523i E39 || E39,523i,528i,520i,530i,540i,525i || rear,Heck,interior,engine,Touring,touring,M5
+search: BMW 5er E39 front || E39 || rear,Heck,interior,engine,Touring,touring,M5
+search: BMW 5 Series G60 || G60 || rear,Heck,interior,Touring,touring,G61,dashboard
+search: BMW E12 520 || E12 || rear,Heck,interior,engine,dashboard
