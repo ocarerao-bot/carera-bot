@@ -1,6 +1,8 @@
-dir: accord2
-File:1981 Honda Accord Hondamatic in yellow, front left.jpg
-search: incategory:"Honda Accord (sixth generation)" front ||  || rear,Rear,interior,engine,dashboard,Interior,Engine,taxi,Taxi,police,Police
-search: incategory:"Honda Accord (sixth generation)" ||  || rear,Rear,interior,engine,dashboard,Interior,Engine,taxi,Taxi,police,Police
-search: incategory:"Honda Accord (first generation)" ||  || rear,Rear,interior,engine,dashboard,Interior,Engine
-search: incategory:"Honda Accord (eleventh generation)" ||  || rear,Rear,interior,engine,dashboard,Interior,Engine,China
+dir: accord3
+search: Honda Accord 1999 || Accord;1998,1999,2000,2001,2002,CG,CF,CH,CL,sixth,6th || rear,Rear,interior,engine,dashboard,Interior,Engine,taxi,Taxi,police
+search: Honda Accord 2001 || Accord;1998,1999,2000,2001,2002,CG,CF,CH,CL,sixth,6th || rear,Rear,interior,engine,dashboard,Interior,Engine,taxi,Taxi,police
+search: Honda Accord coupe 1998 || Accord;1998,1999,2000,2001,2002,CG,sixth,6th || rear,Rear,interior,engine,dashboard,Interior,Engine
+search: Honda Accord CG sedan || Accord;CG,CG5,CG6,sixth,6th,1998,1999,2000,2001,2002 || rear,Rear,interior,engine,dashboard
+search: Honda Accord sixth generation || Accord;sixth,6th,CG,CF,CH,CL || rear,Rear,interior,engine,dashboard
+search: 2023 Honda Accord Touring || Accord;2023,2024,2025,2026 || rear,Rear,interior,engine,dashboard,Interior,Engine,China
+search: 2024 Honda Accord hybrid || Accord;2023,2024,2025,2026 || rear,Rear,interior,engine,dashboard,Interior,Engine,China
