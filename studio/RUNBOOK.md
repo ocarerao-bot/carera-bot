@@ -14,6 +14,10 @@ Goal of every run: from the bot's *car of the day* make **two finished videos**
 other format.** If a price is hard to find, research harder (period brochures/price lists, period road tests,
 de/fr/it/ja Wikipedia, ADAC/Autobild/classic price guides, archive.org). If one era really has no verifiable price,
 pick another generation of the same model that has one. Never invent prices.
+**Photo quality (user, 2026-12-21, Audi quattro):** the old car must look GREAT – sharp, well lit, front 3/4, whole car.
+No flat side profiles, no dull/dark photos, no signs on the windscreen. If the old car is a motorsport legend, use its
+ICONIC form in the eras video (e.g. Ur-quattro → the white works rally car); the price video keeps a road car (the price
+is for the road car). If today's photos are weak, push extra `search:`/`File:` lines to fetch.txt before rendering.
 **Colours = the brand's REAL factory colours (user, 2026-12-18, BMW 5 Series):** pick a named, period-correct factory
 colour of that make/generation (e.g. BMW: E12 Inka Orange / Verona Red, E39 Avus Blue / Oxford Green, G60 Cape York
 Green / M Portimao Blue) and match its real shade (Cape York and Oxford are DARK greens, not bright green). Name the colours
