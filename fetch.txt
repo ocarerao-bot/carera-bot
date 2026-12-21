@@ -1,8 +1,6 @@
-dir: quattro3
-search: Audi quattro A2 rally || quattro,Quattro;A2,A1,rally,Rally,Rallye,1982,1983,1984 || interior,engine,Engine,Interior,rear,Rear,Heck,heck
-search: Audi quattro rally car white || quattro,Quattro;rally,Rally,Rallye,Group B,Gruppe B,WRC || interior,engine,Engine,Interior,rear,Rear,Heck,heck,S1,E2
-search: Audi quattro Mikkola || quattro,Quattro;Mikkola,Blomqvist,Mouton,Röhrl,Rohrl || interior,engine,Engine,Interior
-search: Audi Sport quattro museum || quattro,Quattro;museum,Museum,mobile,Ingolstadt,A2,A1 || interior,engine,Engine,Interior,rear,Rear,Heck,heck
-search: Audi Quattro Eifel Rallye Festival || quattro,Quattro;Eifel,Festival,festival,Rallye,rally || interior,engine,Engine,Interior,rear,Rear,Heck,heck
-search: Audi Ur-Quattro white || quattro,Quattro;white,White,weiss,weiß,Alpinweiss,1980,1981,1982,1983,1984,1985 || interior,engine,Engine,Interior,rear,Rear,Heck,heck,RS2,RS6
-search: 1983 Audi Quattro || quattro,Quattro;1980,1981,1982,1983,1984,1985,1986,1987,1988,1989,1990,1991 || interior,engine,Engine,Interior,rear,Rear,Heck,heck,RS2,RS6,S2,RS 6,A4
+dir: quattro4
+search: Audi Ur-quattro Classic Days || quattro,Quattro;Ur,Classic,classic,1980,1981,1982,1983,1984,1985,1986,1987 || interior,engine,Engine,Interior,rear,Rear,Heck,heck,RS2,RS6,Rally,rally,Rallye,A2,S1,E2
+search: Audi quattro 10V coupe || quattro,Quattro;10V,WR,coupe,Coupe,Turbo,turbo || interior,engine,Engine,Interior,rear,Rear,Heck,heck,RS2,RS6,Rally,rally,Rallye,S1,E2,Coupé GT,Coupe GT
+search: Audi quattro 1982 front || quattro,Quattro;1980,1981,1982,1983,1984,1985,1986,1987,front,Front || interior,engine,Engine,Interior,rear,Rear,Heck,heck,RS2,RS6,Rally,rally,Rallye,S1,E2,80,90,100,A4,A6
+search: Audi Urquattro Techno Classica || quattro,Quattro;Techno,Essen,Retro,Classica,museum,Museum || interior,engine,Engine,Interior,rear,Rear,Heck,heck,RS2,RS6,Rally,rally,Rallye,S1,E2
+search: Audi quattro Tornadorot || quattro,Quattro;rot,red,Red,Tornado,Mars,1980,1981,1982,1983,1984,1985 || interior,engine,Engine,Interior,rear,Rear,Heck,heck,RS2,RS6,Rally,rally,Rallye,S1,E2,TT,A4,A6,RS 6
