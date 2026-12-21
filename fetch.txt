@@ -1,13 +1,6 @@
-dir: quattro
-File:1994 Audi RS2 2.jpg
-File:1994 Audi RS2 Avant in Silver, front left.jpg
-File:1994 Audi RS2.jpg
-File:Audi Ur Quattro (36801568173).jpg
-File:Audi Ur-Quattro (9532193009).jpg
-File:G922RSA Audi Ur-Quattro 20V RR (55526473691).jpg
-search: Audi quattro 1982 red || quattro;Ur,1980,1981,1982,1983,1984,1985,1986,1987,1988,1989,red,Red || rear,Rear,interior,engine,Interior,Engine,Sport,S1,rally,Rally
-search: Audi Ur-Quattro || quattro;Ur,Urquattro || rear,Rear,interior,engine,Interior,Engine,S1,rally,Rally
-search: Audi RS2 Avant Nogaro blue || RS2;Nogaro,blue,Blue,1994,1995 || rear,Rear,interior,engine,Interior,Engine
-search: Audi RS2 Avant || RS2;Avant,1994,1995 || rear,Rear,interior,engine,Interior,Engine
-search: Audi RS6 Avant C8 || RS6,RS 6;C8,2020,2021,2022,2023,2024 || rear,Rear,interior,engine,Interior,Engine,C7,C6,C5,Nardo
-search: 2020 Audi RS 6 Avant || RS;2020,2021,2022,2023,C8 || rear,Rear,interior,engine,Interior,Engine,C7,C6,C5,Nardo
+dir: quattro2
+search: Audi RS6 Avant C8 IAA || RS6,RS 6;C8,2019,2020,2021,2022,2023,2024,IAA || rear,Rear,interior,engine,Interior,Engine,C7,C6,C5,heck,Heck
+search: Audi RS 6 Avant performance || RS;performance,2023,2024,2025,C8 || rear,Rear,interior,engine,Interior,Engine,C7,C6,C5,heck,Heck
+search: Audi RS6 Avant 2020 red || RS6,RS 6;2019,2020,2021,2022,C8,red,Red,Tango || rear,Rear,interior,engine,Interior,Engine,C7,C6,C5,heck,Heck
+search: Audi RS 6 Avant C8 Genf || RS;C8,2019,2020,2021,Genf,Geneva,Frankfurt || rear,Rear,interior,engine,Interior,Engine,C7,C6,C5,heck,Heck
+search: Audi RS6 C8 green || RS6,RS 6;C8,green,Green,Sonoma,2020,2021,2022,2023 || rear,Rear,interior,engine,Interior,Engine,C7,C6,C5
