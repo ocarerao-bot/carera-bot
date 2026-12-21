@@ -1,6 +1,4 @@
 dir: quattro4
-search: Audi Ur-quattro Classic Days || quattro,Quattro;Ur,Classic,classic,1980,1981,1982,1983,1984,1985,1986,1987 || interior,engine,Engine,Interior,rear,Rear,Heck,heck,RS2,RS6,Rally,rally,Rallye,A2,S1,E2
-search: Audi quattro 10V coupe || quattro,Quattro;10V,WR,coupe,Coupe,Turbo,turbo || interior,engine,Engine,Interior,rear,Rear,Heck,heck,RS2,RS6,Rally,rally,Rallye,S1,E2,Coupé GT,Coupe GT
-search: Audi quattro 1982 front || quattro,Quattro;1980,1981,1982,1983,1984,1985,1986,1987,front,Front || interior,engine,Engine,Interior,rear,Rear,Heck,heck,RS2,RS6,Rally,rally,Rallye,S1,E2,80,90,100,A4,A6
-search: Audi Urquattro Techno Classica || quattro,Quattro;Techno,Essen,Retro,Classica,museum,Museum || interior,engine,Engine,Interior,rear,Rear,Heck,heck,RS2,RS6,Rally,rally,Rallye,S1,E2
-search: Audi quattro Tornadorot || quattro,Quattro;rot,red,Red,Tornado,Mars,1980,1981,1982,1983,1984,1985 || interior,engine,Engine,Interior,rear,Rear,Heck,heck,RS2,RS6,Rally,rally,Rallye,S1,E2,TT,A4,A6,RS 6
+File:Audi Quattro green.jpg
+search: Audi Quattro green || quattro,Quattro;green,Green,grün || interior,engine,Engine,Interior,rear,Rear,Heck,heck,RS2,RS6,Rally,rally,Rallye,S1,E2,TT,A4,A6,RS 6,e-tron
+search: Audi quattro coupe 1984 || Quattro;1980,1981,1982,1983,1984,1985,1986,1987,1988,1989,1990,1991 || interior,engine,Engine,Interior,rear,Rear,Heck,heck,RS2,RS6,Rally,rally,Rallye,S1,E2,TT,A4,A6,80,90,100,200,Coupe GT,Coupé GT
