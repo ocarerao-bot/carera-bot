@@ -23,15 +23,17 @@ for l in lines:
             if must:
                 for p in bot.search(f'intitle:"{must[-1][0].rstrip("*")}" {era[1].split()[0]}'): pages.setdefault(p["title"], p)
             for c in bot.candidates(list(pages.values()), set(), must, never)[:5]: titles.append(c["title"])
-    elif l.lower().startswith("search:"):
+    elif l.lower().startswith(("search:", "searchsmall:")):   # searchsmall: also accepts photos from 1000x640 px
         import bot
+        kw = dict(minw=1000, minh=640) if l.lower().startswith("searchsmall:") else {}
         q, _, m = l.split(":", 1)[1].partition("||"); m, _, nv = m.partition("||")
         must = [[t.strip() for t in g.split(",") if t.strip()] for g in m.split(";")] if m.strip() else []
         never = [t.strip() for t in nv.split(",") if t.strip()]
         pages = {p["title"]: p for p in bot.search(q.strip())}
         if must:
             for p in bot.search(f'intitle:"{must[-1][0]}" {q.split()[0]}'): pages.setdefault(p["title"], p)
-        for c in bot.candidates(list(pages.values()), set(), must, never)[:8]: titles.append(c["title"])
+        for c in bot.candidates(list(pages.values()), set(), must, never, **kw)[:8]: titles.append(c["title"])
+        with open(os.path.join(out, "found.txt"), "a") as fh: fh.write(f"## {l}\n" + "\n".join(f"{p['title']} {(p.get('imageinfo') or [{}])[0].get('width')}" for p in pages.values()) + "\n")
     else: titles.append(l)
 for t in titles:
     r = S.get("https://commons.wikimedia.org/w/api.php", params=dict(action="query", format="json", titles=t,

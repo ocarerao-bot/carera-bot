@@ -1,18 +1,18 @@
-dir: golflong
-search: Volkswagen Golf I 1974 front || Golf;I,Mk1,1974,1975,1976,1977,1978 || interior,Interior,engine,Engine,rear,Rear,Heck,heck,GTI,GTi,Cabrio,cabrio,Cabriolet,Jetta,II,III,IV,VI,VII,Caddy
-search: Elektro-Golf 1976 Volkswagen || Golf;Elektro,elektro,Electric,electric,CityStromer,CitySTROMer,Citystromer || VII,e-Golf,Heck,rear
-search: Golf GTI golf ball gear knob || Golf,GTI;knob,Schaltknauf,interior,Interior,Innenraum || VII,VIII
-search: Volkswagen Golf II front || Golf;II,Mk2 || interior,Interior,engine,Engine,rear,Rear,Heck,heck,III,VII,VIII,Jetta
-search: Golf Pikes Peak twin engine || Golf;Pikes,Bimotor,Twin,twin,bimotor || interior,ID
-search: Volkswagen Golf Country || Golf;Country || interior,engine,rear,Heck
-search: Volkswagen Golf III VR6 || Golf;III,Mk3,VR6 || interior,Interior,engine,Engine,rear,Rear,Heck,heck,Cabrio,cabrio,Variant,VIII,Corrado
-search: Volkswagen Golf Harlequin || Golf;Harlequin,Harlekin,harlequin || Polo
-search: Volkswagen Golf R32 Mk4 || Golf;R32 || interior,Interior,engine,Engine,rear,Rear,Heck,heck,Mk5,V
-search: Volkswagen Golf GTI W12 650 || W12;Golf,GTI || Bentley,Phaeton,Touareg,Audi
-search: Volkswagen Golf V GTI front || Golf;V,Mk5 || interior,Interior,engine,Engine,rear,Rear,Heck,heck,VI,VII,VIII,IV,Plus,Variant
-search: Volkswagen Golf VI GTI || Golf;VI,Mk6 || interior,Interior,engine,Engine,rear,Rear,Heck,heck,VII,VIII,Plus,Variant,Cabrio
-search: Volkswagen Golf GTI Clubsport S || Golf;Clubsport || interior,Interior,engine,Engine,rear,Rear,Heck,heck,VIII
-search: Volkswagen Golf VII 2013 front || Golf;VII,Mk7 || interior,Interior,engine,Engine,rear,Rear,Heck,heck,VIII,Variant,Sportsvan
-search: Volkswagen Golf VIII GTI Edition 50 || Golf;Edition 50,EDITION 50 || interior,engine,rear,Heck
-search: Volkswagen Golf VIII R front || Golf;VIII,Mk8 || interior,Interior,engine,Engine,rear,Rear,Heck,heck,Variant,Clubsport
-search: Volkswagen Käfer assembly line Wolfsburg || Volkswagen,VW,Käfer;Produktion,Montage,assembly,Wolfsburg,production,Fertigung || Golf
+dir: golflong2
+searchsmall: VW Golf GTI W12 || W12 || Bentley,Phaeton,Touareg,Nardo,A8,Coupe,Roadster
+searchsmall: Golf W12-650 Volkswagen || Golf,GTI;W12,W12-650,650 ||
+searchsmall: Volkswagen Golf Harlequin || Harlequin,Harlekin ||
+searchsmall: Volkswagen Golf Pikes Peak || Pikes,Bimotor,Bi-Motor,Twin ||
+searchsmall: Golf GTI Bimotor Autostadt || Bimotor,Bi-Motor,Zweimotoren,Pikes ||
+searchsmall: Volkswagen Golf VR6 || Golf;VR6 || interior,engine,Engine,Motor,Emblem
+searchsmall: 1994 Volkswagen Golf III hatchback || Golf;III,1H,Mk3,MK3,1992,1993,1994,1995,1996 || Cabriolet,Cabrio,Variant,rear,Ecomatic
+searchsmall: Volkswagen Golf R32 IV || R32 || Nissan,Skyline,GT-R,rear,interior,engine
+searchsmall: Volkswagen e-Golf || e-Golf,E-Golf || interior,rear,Heck,Ladestecker
+searchsmall: Elektro Golf 1976 Autostadt Museum || Golf;Elektro,Elektro-Golf,CityStromer,Citystromer,CitySTROMer,electric ||
+searchsmall: Volkswagen Golf VI 5-door || Golf;VI,Mk6,5K || Variant,Cabriolet,Plus,rear,interior,VII
+searchsmall: Golf GTI Schaltknauf Golfball || Schaltknauf,Golfball,knob,Knob,shifter ||
+searchsmall: Volkswagen Golf GTI tartan seats interior || Golf,GTI;interior,Interior,Innenraum,seat,seats,Cockpit,cockpit || VII,VIII
+searchsmall: VW Käfer Produktion Wolfsburg 1973 || Käfer,Beetle,Kaefer;Wolfsburg,Produktion,production,assembly,Bundesarchiv ||
+searchsmall: DeLorean DMC-12 || DeLorean;DMC-12,DMC || interior,engine,rear,Back to the Future,Zurück
+searchsmall: Hannoveraner Wallach Pferd || Hannoveraner,Hanoverian ||
+searchsmall: Volkswagen Käfer 1303 1973 || Käfer,Beetle;1303,1302,1972,1973,1974,1975 || Cabrio,Cabriolet,interior,rear

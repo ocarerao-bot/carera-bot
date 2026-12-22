@@ -42,7 +42,7 @@ def title_ok(title, must, never):
     if any(tok_re(t).search(name) for t in never): return False
     return all(any(tok_re(t).search(name) for t in grp) for grp in must)
 
-def candidates(pages, used, must=(), never=()):
+def candidates(pages, used, must=(), never=(), minw=1600, minh=900):
     out = []
     for p in pages:
         title = p.get("title", ""); ii = (p.get("imageinfo") or [{}])[0]; md = ii.get("extmetadata", {})
@@ -51,7 +51,7 @@ def candidates(pages, used, must=(), never=()):
         if not title_ok(title, must, never): continue
         if ii.get("mime") not in ("image/jpeg", "image/png"): continue
         w, h = ii.get("width", 0), ii.get("height", 0)
-        if w < 1600 or h < 900 or w < h: continue           # big, landscape
+        if w < minw or h < minh or w < h: continue           # big, landscape
         score = (2 if GOOD.search(title) else 0) - (5 if BAD.search(title) else 0) + random.random()
         out.append(dict(title=title, score=score, thumb=ii.get("thumburl") or ii.get("url"),
                         page=ii.get("descriptionurl"), orig=ii.get("url"), lic=lic,
