@@ -1,4 +1,18 @@
-dir: quattro4
-File:Audi Quattro green.jpg
-search: Audi Quattro green || quattro,Quattro;green,Green,grün || interior,engine,Engine,Interior,rear,Rear,Heck,heck,RS2,RS6,Rally,rally,Rallye,S1,E2,TT,A4,A6,RS 6,e-tron
-search: Audi quattro coupe 1984 || Quattro;1980,1981,1982,1983,1984,1985,1986,1987,1988,1989,1990,1991 || interior,engine,Engine,Interior,rear,Rear,Heck,heck,RS2,RS6,Rally,rally,Rallye,S1,E2,TT,A4,A6,80,90,100,200,Coupe GT,Coupé GT
+dir: golflong
+search: Volkswagen Golf I 1974 front || Golf;I,Mk1,1974,1975,1976,1977,1978 || interior,Interior,engine,Engine,rear,Rear,Heck,heck,GTI,GTi,Cabrio,cabrio,Cabriolet,Jetta,II,III,IV,VI,VII,Caddy
+search: Elektro-Golf 1976 Volkswagen || Golf;Elektro,elektro,Electric,electric,CityStromer,CitySTROMer,Citystromer || VII,e-Golf,Heck,rear
+search: Golf GTI golf ball gear knob || Golf,GTI;knob,Schaltknauf,interior,Interior,Innenraum || VII,VIII
+search: Volkswagen Golf II front || Golf;II,Mk2 || interior,Interior,engine,Engine,rear,Rear,Heck,heck,III,VII,VIII,Jetta
+search: Golf Pikes Peak twin engine || Golf;Pikes,Bimotor,Twin,twin,bimotor || interior,ID
+search: Volkswagen Golf Country || Golf;Country || interior,engine,rear,Heck
+search: Volkswagen Golf III VR6 || Golf;III,Mk3,VR6 || interior,Interior,engine,Engine,rear,Rear,Heck,heck,Cabrio,cabrio,Variant,VIII,Corrado
+search: Volkswagen Golf Harlequin || Golf;Harlequin,Harlekin,harlequin || Polo
+search: Volkswagen Golf R32 Mk4 || Golf;R32 || interior,Interior,engine,Engine,rear,Rear,Heck,heck,Mk5,V
+search: Volkswagen Golf GTI W12 650 || W12;Golf,GTI || Bentley,Phaeton,Touareg,Audi
+search: Volkswagen Golf V GTI front || Golf;V,Mk5 || interior,Interior,engine,Engine,rear,Rear,Heck,heck,VI,VII,VIII,IV,Plus,Variant
+search: Volkswagen Golf VI GTI || Golf;VI,Mk6 || interior,Interior,engine,Engine,rear,Rear,Heck,heck,VII,VIII,Plus,Variant,Cabrio
+search: Volkswagen Golf GTI Clubsport S || Golf;Clubsport || interior,Interior,engine,Engine,rear,Rear,Heck,heck,VIII
+search: Volkswagen Golf VII 2013 front || Golf;VII,Mk7 || interior,Interior,engine,Engine,rear,Rear,Heck,heck,VIII,Variant,Sportsvan
+search: Volkswagen Golf VIII GTI Edition 50 || Golf;Edition 50,EDITION 50 || interior,engine,rear,Heck
+search: Volkswagen Golf VIII R front || Golf;VIII,Mk8 || interior,Interior,engine,Engine,rear,Rear,Heck,heck,Variant,Clubsport
+search: Volkswagen Käfer assembly line Wolfsburg || Volkswagen,VW,Käfer;Produktion,Montage,assembly,Wolfsburg,production,Fertigung || Golf
