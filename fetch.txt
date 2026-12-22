@@ -1,18 +1,7 @@
-dir: golflong2
-searchsmall: VW Golf GTI W12 || W12 || Bentley,Phaeton,Touareg,Nardo,A8,Coupe,Roadster
-searchsmall: Golf W12-650 Volkswagen || Golf,GTI;W12,W12-650,650 ||
-searchsmall: Volkswagen Golf Harlequin || Harlequin,Harlekin ||
-searchsmall: Volkswagen Golf Pikes Peak || Pikes,Bimotor,Bi-Motor,Twin ||
-searchsmall: Golf GTI Bimotor Autostadt || Bimotor,Bi-Motor,Zweimotoren,Pikes ||
-searchsmall: Volkswagen Golf VR6 || Golf;VR6 || interior,engine,Engine,Motor,Emblem
-searchsmall: 1994 Volkswagen Golf III hatchback || Golf;III,1H,Mk3,MK3,1992,1993,1994,1995,1996 || Cabriolet,Cabrio,Variant,rear,Ecomatic
-searchsmall: Volkswagen Golf R32 IV || R32 || Nissan,Skyline,GT-R,rear,interior,engine
-searchsmall: Volkswagen e-Golf || e-Golf,E-Golf || interior,rear,Heck,Ladestecker
-searchsmall: Elektro Golf 1976 Autostadt Museum || Golf;Elektro,Elektro-Golf,CityStromer,Citystromer,CitySTROMer,electric ||
-searchsmall: Volkswagen Golf VI 5-door || Golf;VI,Mk6,5K || Variant,Cabriolet,Plus,rear,interior,VII
-searchsmall: Golf GTI Schaltknauf Golfball || Schaltknauf,Golfball,knob,Knob,shifter ||
-searchsmall: Volkswagen Golf GTI tartan seats interior || Golf,GTI;interior,Interior,Innenraum,seat,seats,Cockpit,cockpit || VII,VIII
-searchsmall: VW Käfer Produktion Wolfsburg 1973 || Käfer,Beetle,Kaefer;Wolfsburg,Produktion,production,assembly,Bundesarchiv ||
-searchsmall: DeLorean DMC-12 || DeLorean;DMC-12,DMC || interior,engine,rear,Back to the Future,Zurück
-searchsmall: Hannoveraner Wallach Pferd || Hannoveraner,Hanoverian ||
-searchsmall: Volkswagen Käfer 1303 1973 || Käfer,Beetle;1303,1302,1972,1973,1974,1975 || Cabrio,Cabriolet,interior,rear
+dir: astraj
+search: Opel Astra J GTC || Astra;J,GTC || interior,Interior,engine,rear,Rear,Heck,heck,H,Sports Tourer
+search: Opel Astra J OPC || Astra;OPC,VXR || interior,engine,rear,Heck,H,TCR,DTM,Coupé
+searchsmall: Opel Astra J front 2010 || Astra;J || interior,engine,rear,Heck,Sports Tourer,Caravan
+search: Opel Astra L Facelift 2026 || Astra;Facelift,2026,2025 || interior,engine,rear,Heck,J,K,H,G
+search: Opel Astra L Brussels Motor Show 2026 || Astra;L || interior,engine,rear,Heck
+searchsmall: Opel Astra F GSi || Astra;F,GSi || interior,engine,rear,Heck,Cabrio,Cabriolet,Caravan
