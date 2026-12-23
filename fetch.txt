@@ -1,14 +1,7 @@
-dir: p504
-File:2000 Peugeot 406 (D9 MY01) coupe (26952303902).jpg
-File:2019 Peugeot 508 First Edition Front.jpg
-File:2019 Peugeot 508 GT-Line BlueHDi 1.5 (130 PS) Front (1).jpg
-File:Peugeot 406 Coupe (26629620185).jpg
-File:Peugeot 406 Coupé (46527143731).jpg
-File:Peugeot 508 Allure (II) – f 01052019.jpg
-search: Peugeot 504 berline || 504 || interior,engine,rear,Rear,Heck,heck,pick-up,Pick-up,pickup,Pickup,Break,break,Coupé,Cabriolet,Rally,rally,Safari,Dangel
-search: Peugeot 504 GL || 504 || interior,engine,rear,Rear,Heck,pick-up,Pick-up,pickup,Pickup,Break,Coupé,Cabriolet,Rally,Dangel
-searchsmall: Peugeot 504 1970 || 504;1968,1969,1970,1971,1972,1973,1974,1975 || interior,engine,rear,Rear,Heck,pick-up,Pick-up,Pickup,Break,Rally,Dangel
-search: Peugeot 406 saloon || 406 || interior,engine,rear,Rear,Heck,Coupé,Coupe,coupe,Break,break,Estate,estate,Taxi,taxi
-searchsmall: Peugeot 406 1996 || 406;1995,1996,1997,1998,1999 || interior,engine,rear,Rear,Heck,Coupé,Coupe,coupe,Break,Estate
-search: Peugeot 508 II || 508;II,2018,2019,2020,2021,2022,2023,2024,PSE,Hybrid || interior,engine,rear,Rear,Heck,SW,RXH,I,2011,2012
-search: Peugeot 508 PSE || 508;PSE || interior,engine,rear,Rear,Heck
+dir: jimny
+car: Suzuki Jimny
+search: Suzuki LJ10 || LJ10 || interior,engine,rear,Rear,Heck
+search: Suzuki Jimny LJ10 || Jimny;LJ10,LJ20,LJ 10,LJ 20,1970,1971,1972 || interior,engine,rear,Rear,Heck
+searchsmall: Suzuki LJ20 || LJ20,LJ 20,LJ10 || interior,engine,rear,Rear,Heck
+search: Suzuki Jimny 1998 || Jimny;1998,1999,2000,2001,2002,2003,2004,2005,2006,2007,2008,2009,2010,2011,2012,JB43,JB23,Wide,Sierra || interior,engine,rear,Rear,Heck,JB74,JB64,2018,2019,2020,2021
+search: Suzuki Jimny JB74 || Jimny;JB74,Sierra,2018,2019,2020,2021,2022,2023,2024 || interior,engine,rear,Rear,Heck,JB43,JB23,1998,LJ,SJ
