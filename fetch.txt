@@ -1,7 +1,8 @@
-dir: jimny
-car: Suzuki Jimny
-search: Suzuki LJ10 || LJ10 || interior,engine,rear,Rear,Heck
-search: Suzuki Jimny LJ10 || Jimny;LJ10,LJ20,LJ 10,LJ 20,1970,1971,1972 || interior,engine,rear,Rear,Heck
-searchsmall: Suzuki LJ20 || LJ20,LJ 20,LJ10 || interior,engine,rear,Rear,Heck
-search: Suzuki Jimny 1998 || Jimny;1998,1999,2000,2001,2002,2003,2004,2005,2006,2007,2008,2009,2010,2011,2012,JB43,JB23,Wide,Sierra || interior,engine,rear,Rear,Heck,JB74,JB64,2018,2019,2020,2021
-search: Suzuki Jimny JB74 || Jimny;JB74,Sierra,2018,2019,2020,2021,2022,2023,2024 || interior,engine,rear,Rear,Heck,JB43,JB23,1998,LJ,SJ
+dir: jimny2
+search: Suzuki Jimny JB43 || JB43,JB 43 || interior,engine,rear,Rear,Heck,JB74,JB64
+search: Suzuki Jimny Sierra JB43 || Sierra;JB43,JB33,2002,2003,2004,2005,2006,2007,2008,2009,2010,2011,2012,2013,2014,2015,2016,2017 || interior,engine,rear,Rear,Heck,JB74,JB64
+searchsmall: Suzuki Jimny JB23 || JB23,JB 23 || interior,engine,rear,Rear,Heck,JB74,JB64
+search: Suzuki Jimny 1.3 || Jimny;1.3,1998,1999,2000,2001,2002,2003,2004,2005,2006,2007,2008,2009,2010,2011,2012,2013,2014,2015,2016,2017 || interior,engine,rear,Rear,Heck,JB74,JB64,2018,2019,2020,2021,2022,2023,2024,LJ,SJ
+search: Suzuki Jimny yellow || Jimny;yellow,Yellow,Kinetic,gelb,Gelb || interior,engine,rear,Rear,Heck,LJ,SJ
+search: Suzuki Jimny blue || Jimny;blue,Blue,Brisk,blau,Blau || interior,engine,rear,Rear,Heck,LJ,SJ
+search: Suzuki Jimny red || Jimny;red,Red,rot,Rot || interior,engine,rear,Rear,Heck,LJ,SJ
