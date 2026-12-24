@@ -1,12 +1,5 @@
-dir: c190
-File:2001 Mercedes-Benz W203 C200 Kompressor, front left, 06-29-2024.jpg
-File:Mercedes-Benz C200 Kompressor W203 (7539598236).jpg
-File:Mercedes-Benz C200 AVANTGARDE (W206) front.jpg
-File:Mercedes-Benz C200 4MATIC AVANTGARDE (W206) front.jpg
-File:2024 Mercedes-Benz W206 C180 Avantgarde in Mojave Silver, front right, 07-10-2024.jpg
-search: Mercedes-Benz 190 W201 red || W201,190;red,rot,Red,Rot || interior,engine,rear,Rear,Heck,DTM,Innenraum
-search: Mercedes-Benz 190 E W201 front || W201,190;front,Front,vorne || interior,engine,rear,Rear,Heck,DTM,Innenraum,W124
-search: Mercedes-Benz 190 E 2.3-16 || 2.3-16,2.3,2.5-16;190 || interior,engine,rear,Rear,Heck,Innenraum
-search: Mercedes-Benz W203 red || W203;red,rot,Red,Rot,blue,Blau,blau || interior,engine,rear,Rear,Heck,DTM,Innenraum
-search: Mercedes-Benz W206 blue || W206;blue,Blue,blau,red,Red,green,Green,Rot || interior,engine,rear,Rear,Heck,Innenraum
-search: Mercedes-Benz C-Class W206 2021 || W206 || interior,engine,rear,Rear,Heck,Innenraum,AMG GT
+dir: c190b
+search: Mercedes-Benz W206 || W206;front,Front,left,right || interior,engine,rear,Rear,Heck,Innenraum,silver,Silver,black,Black,white,White,grey,Grey
+search: Mercedes-Benz C-Class W203 front || W203;front,Front,left,right || interior,engine,rear,Rear,Heck,Innenraum,DTM,silver,Silver,black,Black
+search: Mercedes-Benz 190 W201 || W201;front,Front,left,right,vorne || interior,engine,rear,Rear,Heck,Innenraum,DTM,2.5-16,2.3-16,Evo
+search: Mercedes-AMG C 63 S E Performance || C 63,C63;W206,E Performance,2023,2024 || interior,engine,rear,Rear,Heck,Innenraum
