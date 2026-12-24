@@ -1,5 +1,5 @@
 {
- "next": 52,
+ "next": 53,
  "used": [
   "File:'04-'06 Jeep Wrangler TJ Convertible (Orange Julep).jpg",
   "File:-01 ITALY Fiat Panda 1980 ( 141) in snow in Milan.JPG",
@@ -91,6 +91,7 @@
   "File:2001 Mazda MX-5 S (NB) - 1.8 (140PS) petrol manual - 2025-05-05, front right.jpg",
   "File:2001 Mazda MX-5 S (NB) - 1.8 (140PS) petrol manual - 2025-05-05, rear right.jpg",
   "File:2001 Mazda MX-5 S (NB) - 1.8 (140PS) petrol manual - 2025-05-05, right side.jpg",
+  "File:2001 Mercedes-Benz W203 C200 Kompressor, front left, 06-29-2024.jpg",
   "File:2002 (02) Ford Focus Ghia.jpg",
   "File:2002 Toyota Hilux (1).jpg",
   "File:2003 Ford F-150 XLT SuperCab Flareside 4x4 with XLT Sport Group, front left, 03-30-2023.jpg",
@@ -124,6 +125,7 @@
   "File:2024 Ford F-150 King Ranch front view.jpg",
   "File:2024 Ford F-150 Lariat front view.jpg",
   "File:2024 Honda Civic Type R FL5 in Championship White, front left, 06-30-2024.jpg",
+  "File:2024 Mercedes-Benz W206 C180 Avantgarde in Mojave Silver, front right, 07-10-2024.jpg",
   "File:2024 Toyota Land Cruiser 250 VX in Platinum White Pearl Mica, front left.jpg",
   "File:23 Toyota Prius (XW60) 1.jpg",
   "File:8R engine in a 1971 Toyota Hilux.jpg",
@@ -248,6 +250,10 @@
   "File:Mazda3 Hatchback (BP) Washington DC Metro Area, USA (1).jpg",
   "File:Mercedes-AMG R232 SL 43 MANUFAKTUR Alpine Grey (1).jpg",
   "File:Mercedes-AMG SL 63 4MATIC+ (R232) front.jpg",
+  "File:Mercedes-Benz C-Klasse (W203) DTM (2004) (52572519517).jpg",
+  "File:Mercedes-Benz C200 4MATIC AVANTGARDE (W206) front.jpg",
+  "File:Mercedes-Benz C200 AVANTGARDE (W206) front.jpg",
+  "File:Mercedes-Benz C200 Kompressor W203 (7539598236).jpg",
   "File:Mercedes-Benz E320 (W210) Washington DC Metro Area, USA (1).jpg",
   "File:Mercedes-Benz G 580 with EQ Technology (W465) front.jpg",
   "File:Mercedes-Benz G 580 with EQ Technology Edition 1 (W465) front.jpg",
@@ -427,5 +433,5 @@
   "File:Willys-Overland CJ-2A.jpg",
   "File:Würgauer Bergrennen Porsche 911-20220911-RM-115032.jpg"
  ],
- "last": "2026-12-23"
+ "last": "2026-12-24"
 }
