@@ -1,5 +1,5 @@
-dir: c190b
-search: Mercedes-Benz W206 || W206;front,Front,left,right || interior,engine,rear,Rear,Heck,Innenraum,silver,Silver,black,Black,white,White,grey,Grey
-search: Mercedes-Benz C-Class W203 front || W203;front,Front,left,right || interior,engine,rear,Rear,Heck,Innenraum,DTM,silver,Silver,black,Black
-search: Mercedes-Benz 190 W201 || W201;front,Front,left,right,vorne || interior,engine,rear,Rear,Heck,Innenraum,DTM,2.5-16,2.3-16,Evo
-search: Mercedes-AMG C 63 S E Performance || C 63,C63;W206,E Performance,2023,2024 || interior,engine,rear,Rear,Heck,Innenraum
+dir: c190c
+search: Mercedes-Benz 190 E 1984 || 190 E,190E,190;1982,1983,1984,1985,1986,1987,1988 || interior,engine,rear,Rear,Heck,Innenraum,DTM,2.5-16,2.3-16,Evo,Motor
+search: Mercedes-Benz 190 D || 190 D,190D,190 Diesel || interior,engine,rear,Rear,Heck,Innenraum,Motor
+search: Mercedes-Benz W201 front left || W201 || interior,engine,rear,Rear,Heck,Innenraum,DTM,Evo,Motor
+search: Mercedes 190E 2.6 || 2.6,2.3,1.8;190 || interior,engine,rear,Rear,Heck,Innenraum,DTM,Evo,16,Motor
