@@ -1,4 +1,12 @@
-dir: jimny3
-search: Suzuki Jimny Brisk Blue || Jimny || interior,engine,rear,Rear,Heck,LJ,SJ
-search: Suzuki Jimny Kinetic Yellow || Jimny || interior,engine,rear,Rear,Heck,LJ,SJ
-search: Suzuki Jimny 2018 || Jimny;2018,2019,2020,2021,2022,2023,2024,2025,JB64,JB74 || interior,engine,rear,Rear,Heck,LJ,SJ,JB23,JB43
+dir: c190
+File:2001 Mercedes-Benz W203 C200 Kompressor, front left, 06-29-2024.jpg
+File:Mercedes-Benz C200 Kompressor W203 (7539598236).jpg
+File:Mercedes-Benz C200 AVANTGARDE (W206) front.jpg
+File:Mercedes-Benz C200 4MATIC AVANTGARDE (W206) front.jpg
+File:2024 Mercedes-Benz W206 C180 Avantgarde in Mojave Silver, front right, 07-10-2024.jpg
+search: Mercedes-Benz 190 W201 red || W201,190;red,rot,Red,Rot || interior,engine,rear,Rear,Heck,DTM,Innenraum
+search: Mercedes-Benz 190 E W201 front || W201,190;front,Front,vorne || interior,engine,rear,Rear,Heck,DTM,Innenraum,W124
+search: Mercedes-Benz 190 E 2.3-16 || 2.3-16,2.3,2.5-16;190 || interior,engine,rear,Rear,Heck,Innenraum
+search: Mercedes-Benz W203 red || W203;red,rot,Red,Rot,blue,Blau,blau || interior,engine,rear,Rear,Heck,DTM,Innenraum
+search: Mercedes-Benz W206 blue || W206;blue,Blue,blau,red,Red,green,Green,Rot || interior,engine,rear,Rear,Heck,Innenraum
+search: Mercedes-Benz C-Class W206 2021 || W206 || interior,engine,rear,Rear,Heck,Innenraum,AMG GT
