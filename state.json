@@ -1,5 +1,5 @@
 {
- "next": 53,
+ "next": 54,
  "used": [
   "File:'04-'06 Jeep Wrangler TJ Convertible (Orange Julep).jpg",
   "File:-01 ITALY Fiat Panda 1980 ( 141) in snow in Milan.JPG",
@@ -70,6 +70,7 @@
   "File:1994 Audi RS2.jpg",
   "File:1994 Ford Mustang GT convertible, front left, 08-06-2023.jpg",
   "File:1994 Range Rover Classic County LWB V8, front left, 06-02-2024.jpg",
+  "File:1994 Renault Clio RN Automatic 1.4.jpg",
   "File:1994 Volkswagen Corrado VR6 (86598).jpg",
   "File:1995 Ford Mustang convertible, front left, 08-06-2023.jpg",
   "File:1996 Audi A6 2.5 TDI SE Avant.jpg",
@@ -173,6 +174,7 @@
   "File:BMW i5 (G60) Washington DC Metro Area, USA (1).jpg",
   "File:BMW i5 (G60) Washington DC Metro Area, USA (2).jpg",
   "File:BMW i5 (G60) Washington DC Metro Area, USA (4).jpg",
+  "File:Berlin 20260323 Renault Clio I 02.jpg",
   "File:Black Mercedes-Benz G 350d (W463) front.jpg",
   "File:Black Mercedes-Benz G350d (W463) front.jpg",
   "File:Black and Tan Ford Bronco Eddie Bauer on W Ann Rd.jpg",
@@ -335,6 +337,8 @@
   "File:Porsche 911 T, Bj. 1972, front (2013-05-04 Sp).JPG",
   "File:Porsche 991 GT3 with touring package 1X7A0365.jpg",
   "File:Prius PHV XW30 Akku.JPG",
+  "File:RENAULT CLIO II PHASE II 5 DOOR China (2).jpg",
+  "File:RENAULT CLIO II PHASE II 5 DOOR China.jpg",
   "File:Range Rover (L460) Washington DC Metro Area, USA (1).jpg",
   "File:Range Rover Classic 2-Door at Legendy 2018 in Prague.jpg",
   "File:Range Rover Classic 2-door in Astral Silver, front left.jpg",
@@ -350,6 +354,11 @@
   "File:Renault 5 E-Tech 162931.jpg",
   "File:Renault 5 E-Tech Electric DSC 7169.jpg",
   "File:Renault 5 E-Tech Rolland Garros.jpg",
+  "File:Renault Clio I RT in Specchiolla, Italy (1).jpg",
+  "File:Renault Clio II at the 2005 Rallye des Images.jpg",
+  "File:Renault Clio R.S. Line (V) – f 17102021.jpg",
+  "File:Renault Clio V (2023) Esprit Alpine Automesse Ludwigsburg 2023 1X7A0015.jpg",
+  "File:Renault Clio V IMG 4178.jpg",
   "File:Renault Super 5 (43977190571).jpg",
   "File:Renault Super 5 Tractor (1).jpg",
   "File:Renault Supercinq GT Turbo rallye de l'Ardèche 2023.jpg",
@@ -433,5 +442,5 @@
   "File:Willys-Overland CJ-2A.jpg",
   "File:Würgauer Bergrennen Porsche 911-20220911-RM-115032.jpg"
  ],
- "last": "2026-12-24"
+ "last": "2026-12-25"
 }
