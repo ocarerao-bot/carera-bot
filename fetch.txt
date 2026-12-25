@@ -1,5 +1,14 @@
-dir: c190c
-search: Mercedes-Benz 190 E 1984 || 190 E,190E,190;1982,1983,1984,1985,1986,1987,1988 || interior,engine,rear,Rear,Heck,Innenraum,DTM,2.5-16,2.3-16,Evo,Motor
-search: Mercedes-Benz 190 D || 190 D,190D,190 Diesel || interior,engine,rear,Rear,Heck,Innenraum,Motor
-search: Mercedes-Benz W201 front left || W201 || interior,engine,rear,Rear,Heck,Innenraum,DTM,Evo,Motor
-search: Mercedes 190E 2.6 || 2.6,2.3,1.8;190 || interior,engine,rear,Rear,Heck,Innenraum,DTM,Evo,16,Motor
+dir: clio
+File:1994 Renault Clio RN Automatic 1.4.jpg
+File:Berlin 20260323 Renault Clio I 02.jpg
+File:Renault Clio I RT in Specchiolla, Italy (1).jpg
+File:RENAULT CLIO II PHASE II 5 DOOR China.jpg
+File:Renault Clio II at the 2005 Rallye des Images.jpg
+File:Renault Clio R.S. Line (V) – f 17102021.jpg
+File:Renault Clio V (2023) Esprit Alpine Automesse Ludwigsburg 2023 1X7A0015.jpg
+File:Renault Clio V IMG 4178.jpg
+search: Renault Clio Williams || Williams || interior,engine,rear,Rear,Heck,Innenraum,Motor,rally,Rally
+search: Renault Clio V6 || V6 || interior,engine,rear,Rear,Heck,Innenraum,Motor,Trophy
+search: Renault Clio II front || Clio II,Clio 2;1998,1999,2000,2001,2002,2003 || interior,engine,rear,Rear,Heck,Innenraum,Motor,V6,rally,Rally,Cup
+search: Renault Clio V E-Tech || Clio;E-Tech,Hybrid,V,2020,2021,2022 || interior,engine,rear,Rear,Heck,Innenraum,Motor
+search: Renault Clio 1991 red || Clio;1990,1991,1992,1993,1994,RN,RT,RL || interior,engine,rear,Rear,Heck,Innenraum,Motor,Williams,II,rally
