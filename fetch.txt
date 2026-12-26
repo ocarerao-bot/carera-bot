@@ -1,11 +1,9 @@
-dir: rav4
-File:Moscow, Toyota RAV4 (XA10) Apr 2026 04.jpg
-File:Toyota RAV4 (XA10) IMG 1260.jpg
-File:Toyota RAV4 (XA10) Washington DC Metro Area, USA (1).jpg
-search: Toyota RAV4 XA10 || RAV4;XA10,1994,1995,1996,1997,1998,first generation,SXA10,SXA11 || interior,engine,rear,Rear,Heck,Innenraum,Motor,Cockpit,EV,rally
-search: Toyota RAV4 1996 red || RAV4;1995,1996,1997,1998,XA10,red,Red || interior,engine,rear,Rear,Heck,Innenraum,Motor,Cockpit,EV
-search: Toyota RAV4 XA30 || RAV4;XA30,2006,2007,2008,2009,2010,third generation || interior,engine,rear,Rear,Heck,Innenraum,Motor,Cockpit,EV
-search: Toyota RAV4 2009 red || RAV4;XA30,2006,2007,2008,2009,2010,2011,2012;red,Red,blue,Blue || interior,engine,rear,Rear,Heck,Innenraum,Motor,Cockpit
-search: Toyota RAV4 XA50 || RAV4;XA50,2019,2020,2021,2022,fifth generation,Hybrid,Prime || interior,engine,rear,Rear,Heck,Innenraum,Motor,Cockpit
-search: Toyota RAV4 Prime || RAV4;Prime,PHV,Plug-in,plug-in;XA50,2020,2021,2022,2023 || interior,engine,rear,Rear,Heck,Innenraum,Motor,Cockpit
-search: Toyota RAV4 XA50 blue || RAV4;XA50,2019,2020,2021,2022,2023;blue,Blue,red,Red,Ruby || interior,engine,rear,Rear,Heck,Innenraum,Motor,Cockpit
+dir: rav4b
+search: Toyota RAV4 (XA30) || RAV4;XA30,III,2005,2006,2007,2008,2009,2010,2011,2012 || interior,engine,rear,Rear,Heck,Innenraum,Motor,Cockpit
+search: Toyota RAV4 III || RAV4;III,XA30,3rd,third,2006,2007,2008,2009 || interior,engine,rear,Rear,Heck,Innenraum,Motor,Cockpit
+search: 2009 Toyota RAV4 || RAV4;2006,2007,2008,2009,2010,2011,2012 || interior,engine,rear,Rear,Heck,Innenraum,Motor,Cockpit,XA40,XA50,XA20,EV
+search: Toyota RAV4 2.2 D-4D || RAV4;2.2,D-4D,D-CAT,2.0,VVT-i;2006,2007,2008,2009,2010,III,XA30 || interior,engine,rear,Rear,Heck,Innenraum,Motor,Cockpit
+search: Toyota RAV4 V6 Sport || RAV4;V6,Sport,Limited,3.5;2006,2007,2008,2009,2010,2011,2012 || interior,engine,rear,Rear,Heck,Innenraum,Motor,Cockpit
+search: Toyota RAV4 first generation 1995 || RAV4;1994,1995,1996,1997,1998,1999,2000,XA10,first,I || interior,engine,rear,Rear,Heck,Innenraum,Motor,Cockpit,XA20,XA30
+search: Toyota RAV4 Prime red || RAV4;Prime,Plug-in,PHEV,Hybrid,XA50,2020,2021,2022,2023;red,Red,Supersonic || interior,engine,rear,Rear,Heck,Innenraum,Motor,Cockpit
+search: 2021 Toyota RAV4 || RAV4;2019,2020,2021,2022,2023,XA50 || interior,engine,rear,Rear,Heck,Innenraum,Motor,Cockpit
