@@ -203,10 +203,10 @@ def whip(a,b,u,dr=1):                              # a -> b, whip pan with motio
     if dr>0: f[:,:W-off]=a[:,off:]; f[:,W-off:]=b[:,:off]
     else: f[:,off:]=a[:,:W-off]; f[:,:off]=b[:,W-off:]
     k=int(150*math.sin(math.pi*cl(u)))|1; g=cv2.blur(f,(k,1)) if k>3 else f; g[1012:]=b[1012:]; return g
-_tp={}
+_tp={}; PW=2700
 def paper(col):
     if col not in _tp:
-        P.rnd=random.Random(9); w=2700; r=np.random.default_rng(3); n=lambda s:np.interp(np.arange(H),np.arange(0,H+40,40),r.normal(0,1,len(np.arange(0,H+40,40))))*s; j=lambda:np.convolve(r.normal(0,1,H+8),np.ones(5)/5,"same")[4:4+H]*4
+        P.rnd=random.Random(9); w=PW; r=np.random.default_rng(3); n=lambda s:np.interp(np.arange(H),np.arange(0,H+40,40),r.normal(0,1,len(np.arange(0,H+40,40))))*s; j=lambda:np.convolve(r.normal(0,1,H+8),np.ones(5)/5,"same")[4:4+H]*4
         e1=130+n(34)+j(); e2=w-130+n(34)+j(); xx=np.arange(w)[None].astype(np.float32); a=np.clip(xx-e1[:,None],0,1)*np.clip(e2[:,None]-xx,0,1); c=np.zeros((H,w,3),np.float32)+np.array(col); hh=np.array(U.halftone(w,H,(0,0,0),26))[...,3]>0; c[hh]*=.86; rim=((xx-e1[:,None]-n(9)[:,None]-24)<0)|((e2[:,None]-xx-n(9)[:,None]-24)<0); c[rim]=(246,244,238); _tp[col]=Sp(np.dstack([c,a*255]).astype(np.uint8))
     return _tp[col]
 def tear(a,b,u,col):                              # torn paper sweeps right -> left

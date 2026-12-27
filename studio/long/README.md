@@ -8,3 +8,4 @@ The user speaks the text himself (ElevenLabs, his own voice) and sends one MP3. 
 5. `render.py 0 31` and `render.py 31 58` in parallel (about 4 min); one shot: `render.py only b3_0`.
 6. `music.py` (score per decade + effects from out/*.json), `mix.py`, `thumb.py`.
 Check: transcribe the finished mix and compare with the script, look at one frame per shot.
+7. `teaser.py render` = 9:16 teaser (post and story) for TikTok and Instagram, with the live waveform of his voice. The long video also gets an .srt for YouTube.
