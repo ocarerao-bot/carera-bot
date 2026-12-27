@@ -1,0 +1,10 @@
+# Long 16:9 videos ("One car. Eight eras.")
+Work folder: /home/claude/vid/golf8 (cut/ spr/ bg/ out/). All figures METRIC, power in HP.
+The user speaks the text himself (ElevenLabs, his own voice) and sends one MP3. NEVER commit his voice: this repo is public.
+1. `golf8_script.py` = text and subtitles. `golf8_elevenlabs.txt` = paste text.
+2. `golf8/asr.py` (sherpa-onnx parakeet-tdt-0.6b-v2-int8, from the k2-fsa GitHub release) -> words.json; `align.py` -> start/end of every line; `timing.py` -> chapter gaps, shot list, voice.wav, tl.json.
+3. `cutout.py` (rembg) -> `prep.py` (glass, plates, factory colours, Harlequin panels) -> spr/*.png.
+4. `leng.py` = engine, `shots1-3.py` = storyboard. Look first: `prev.py out.jpg shots3 b3_0,z1_0 .4,.9`.
+5. `render.py 0 31` and `render.py 31 58` in parallel (about 4 min); one shot: `render.py only b3_0`.
+6. `music.py` (score per decade + effects from out/*.json), `mix.py`, `thumb.py`.
+Check: transcribe the finished mix and compare with the script, look at one frame per shot.

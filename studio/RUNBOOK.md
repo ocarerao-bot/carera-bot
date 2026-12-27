@@ -253,3 +253,6 @@ c) **Archive (user, 2026-11-22):** nothing extra to do – the `deliver` workflo
 - Never write the Telegram token or the user's e-mail into any file, message or log. Secrets stay in GitHub.
 - Never invent prices, facts or photo credits. Never use photos with people inside the cars.
 - Never push to `main` anything except `fetch.txt` (and fixes to the studio if really needed).
+
+## Long YouTube videos (16:9)
+Code and steps: `studio/long/README.md`. The user records the text with his own ElevenLabs voice; the video is cut to his MP3. Never commit his voice (public repo).

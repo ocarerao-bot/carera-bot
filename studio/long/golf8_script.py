@@ -27,7 +27,7 @@ B=[
 ("c4",3,.9,[("Only two hundred sixty-four were made.","ONLY 264|WERE MADE.","ONLY 264"),("One dealer even swapped the panels back... just to sell them.","ONE DEALER SWAPPED|THEM BACK... TO SELL THEM.","TO SELL THEM.")]),
 
 ("d1",4,.35,[("Nineteen ninety-seven. Golf number four.","1997.|GOLF NUMBER FOUR.",""),("Solid, clean, grown up.","SOLID. CLEAN.|GROWN UP.","")]),
-("d2",4,.35,[("And then they built the R thirty-two.","THEN THEY BUILT|THE R32.","THE R32."),("A three point two liter six cylinder. All-wheel drive.","3.2-LITER SIX.|ALL-WHEEL DRIVE.","ALL-WHEEL DRIVE."),("Two hundred fifty kilometers an hour.","250 KM/H.","250 KM/H."),("They sold three times as many as planned.","SOLD 3X MORE|THAN PLANNED.","SOLD 3X MORE")]),
+("d2",4,.35,[("And then they built the R thirty-two.","THEN THEY BUILT|THE R32.","THE R32."),("A three point two liter six cylinder. All-wheel drive.","3.2-LITER SIX.|ALL-WHEEL DRIVE.","ALL-WHEEL DRIVE."),("Two hundred fifty kilometers an hour.","250 KM/H.","250 KM/H."),("They sold three times as many as planned.","SOLD 3X AS MANY|AS PLANNED.","3X AS MANY")]),
 ("d3",4,.35,[("In two thousand three, it made history.","IN 2003,|IT MADE HISTORY.","IT MADE HISTORY."),("The first production car in the world with a dual-clutch gearbox.","WORLD'S FIRST PRODUCTION CAR|WITH A DUAL-CLUTCH GEARBOX.","DUAL-CLUTCH GEARBOX.")]),
 ("d4",4,.9,[("Two clutches. The next gear is already waiting.","TWO CLUTCHES. THE NEXT GEAR|IS ALREADY WAITING.",""),("Today, Ferrari and Bugatti use the same idea.","TODAY, FERRARI & BUGATTI|USE THE SAME IDEA.","USE THE SAME IDEA.")]),
 
