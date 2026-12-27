@@ -183,7 +183,10 @@ Never mirror a car that shows lettering (badges read backwards).
 trio `trw` ≈ 520–650; price `cw` ≈ 880–1020, hook new car 800 / old car 760, CTA grid cars ≥ 320, CTA new car ≈ 560.
 Check in the preview that nothing is cut off at the edges and the texts stay readable.
 
-**Units (user, 2026-11-21): the channel is English – always HP (not PS), mph / km/h, never German words
+**METRIC (user, 2026-12-22, repeated 2026-12-27): all figures on screen AND in the voice are metric – km/h, km, kg, m,
+0-100 km/h, L/100 km. No mph, miles, lbs, feet, mpg, 0-62/0-60. Power stays in HP, prices stay in USD.**
+
+**Units (user, 2026-11-21): the channel is English – always HP (not PS), km/h, never German words
 like "PS", "Getriebe", "Liter" on screen or in the voice.**
 
 ## 6. Voice and sound (both videos)
