@@ -5,11 +5,11 @@ E.W,E.H,E.BW,E.BH,E.SUBY=1080,1920,1180,2060,1490; E.PW=1640
 import shots1 as S1; S1.W,S1.H=1080,1920
 from leng import *; from shots1 import pistons,glyph,scrib,arrow_,flash,CARS8,confetti
 W,H,BW,BH=1080,1920,1180,2060; O=D+"teaser/"; TL=json.load(open(D+"tl.json")); w_=lambda k,x:[w[1] for w in TL["words"] if w[2]==k and w[0].startswith(x)][0]; LN={(l["id"],l["i"]):l for l in TL["lines"]}
-CUT=[0,3.0667,6.8333,10.8333,15.5,19.5,24.5]; TOT=CUT[-1]; WORKS=17.45; ERA=20.75
+CUT=[0,3.0667,6.8333,10.8333,15.5,18.5,24.0]; TOT=CUT[-1]; LOOK=17.1; ERA=19.8; MUS=.19   # user 2026-12-27: music quieter, never cut it out for a line
 # ---------- voice track + envelope for the live waveform
 v0,SR=sf.read(D+"voice.wav",dtype="float32"); V=np.zeros(int(TOT*SR),np.float32); V[:int(15.25*SR)]=v0[:int(15.25*SR)]
 def add(a,b,t): x=v0[int(a*SR):int(b*SR)].copy(); n=int(.02*SR); x[:n]*=np.linspace(0,1,n); x[-n:]*=np.linspace(1,0,n); i=int(t*SR); V[i:i+len(x)]+=x
-k=LN["a4",0]; add(k["a"]-.06,k["b"]+.10,WORKS-.06); k=LN["z3",0]; add(k["a"]-.06,k["b"]+.12,ERA-.06)
+add(259.90,260.92,LOOK-.05); k=LN["z3",0]; add(k["a"]-.06,k["b"]+.12,ERA-.06)
 _e=np.sqrt(np.convolve(V**2,np.ones(1600)/1600,"same"))[::400]; _e=np.clip(_e/np.percentile(_e[_e>.02],92),0,1.15)   # 120 values per second
 env_=lambda t:float(_e[int(np.clip(t*120,0,len(_e)-1))])
 def bg(ch,v,dim=1.):
@@ -47,9 +47,9 @@ def s5():
     def wave(f,q,_):
         t=q+t0
         def d(c):
-            for i in range(27): u=max(0,abs(i-13)-4)/9; h=26+16*math.sin(q*5+i*.8)+470*env_(t-u*.16)*(1-.55*u)*(.75+.25*math.sin(i*2.1+q*20)); x=22+i*40; rr(c,x,300-h/2,24,h,12); rgb(c,YE if i%2 else WH); c.fill()
+            for i in range(27): u=max(0,abs(i-13)-4)/9; h=44+30*math.sin(q*7+i*.8)*math.sin(q*3+i*.31)+470*env_(t-u*.16)*(1-.55*u)*(.75+.25*math.sin(i*2.1+q*20)); x=22+i*40; rr(c,x,300-h/2,24,h,12); rgb(c,YE if i%2 else WH); c.fill()
         mid(f,cw(1090,620,d),W/2,900)
-    s.fn(wave,.2); s.fn(lambda f,q,_:mid(f,cw(330,380,lambda c:(circ(c,165,190,155,K,12,YE),mic(c,165,200,190))),W/2,900,eb(q/.3)*(1+.10*env_(q+t0+.3))),.3); s.a(lab("NEW ON THE CHANNEL",56,K,YE,-3),W/2,345,.45,"pop"); s.a(spray("MY OWN VOICE",230,WH,seed=4,rot=3,maxw=960),W/2,500,.62,"stamp"); subs(s,t0,("AND IT WORKS.","IT WORKS.",WORKS,CUT[5]+.1)); s.fx("riser",.0); return s
+    s.fn(wave,.2); s.fn(lambda f,q,_:mid(f,cw(330,380,lambda c:(circ(c,165,190,155,K,12,YE),mic(c,165,200,190))),W/2,900,eb(q/.3)*(1+.10*env_(q+t0+.3))),.3); s.a(lab("NEW ON THE CHANNEL",56,K,YE,-3),W/2,345,.45,"pop"); s.a(spray("MY OWN VOICE",230,WH,seed=4,rot=3,maxw=960),W/2,500,.62,"stamp"); subs(s,t0,("NOW LOOK|AT THIS.","AT THIS.",LOOK,CUT[5]+.1)); s.fx("riser",.0); return s
 @memo
 def tprint(w):
     im=Image.open(D+"CarEra_Golf_8_Eras_thumbnail.jpg").convert("RGB"); im=im.resize((w,round(w*9/16)),Image.LANCZOS); b=14; o=Image.new("RGBA",(im.width+2*b,im.height+2*b),(248,246,240,255)); o.paste(im,(b,b)); return Sp(rotim(hs(o,(12,14)),2))
@@ -80,13 +80,14 @@ def render():
 def audio(ev):
     src=open("music.py").read(); G={"__name__":"x"}; exec(src[:src.index("CH=[((62")],G); exec("sweep=None\n"+src[src.index("def sweep"):src.index("G=dict(whip")],G)   # instruments and effects only
     mu=sf.read(D+"music.wav")[0]; n=int(TOT*SR); M=np.zeros((n,2)); a=int(15.5*SR); M[:a]=mu[:a]; b=int(6*SR); M[a:a+b]=mu[int(259*SR):int(265*SR)]; c=a+b; q=mu[int(279.5*SR):int(279.5*SR)+n-c]; M[c:c+len(q)]=q
-    e=np.repeat(np.clip(_e*1.6,0,1),400)[:n]; e=np.pad(e,(0,n-len(e))); k=np.hanning(int(.3*SR)); e=np.convolve(e,k/k.sum(),"same") if n<1 else __import__("scipy.signal",fromlist=["x"]).oaconvolve(e,k/k.sum(),"same").clip(0,1); g=1-.62*np.clip(e*1.5,0,1)
-    t=np.arange(n)/SR; g*=1-.97*np.clip((t-(WORKS-.32))/.05,0,1)*np.clip(((WORKS+1.05)-t)/.05,0,1)                         # music stops for "And it works."
+    e=np.zeros(n); iv=[(l["a"],l["b"]) for l in TL["lines"] if l["ch"]==0]+[(LOOK,LOOK+.9),(ERA,ERA+1.3)]
+    for a_,b_ in iv: e[int(max(0,a_-.10)*SR):int((b_+.02)*SR)]=1
+    k=np.hanning(int(.34*SR)); e=__import__("scipy.signal",fromlist=["x"]).oaconvolve(e,k/k.sum(),"same").clip(0,1); g=1-.47*e       # one smooth dip per sentence, no pumping
     X=np.zeros((n,2)); lv=dict(whip=.75,tear=.95,pop=.42,swish=.45,stamp=.95,rev=.75)
     for nme,tt,gg in ev:
         if nme=="riser": continue
         x=G["make"](nme); i=int(tt*SR); x=x[:max(0,n-i)]; X[i:i+len(x)]+=(x*gg*lv.get(nme,.7))[:,None]
-    mix=V[:n,None]*.98+M*(.40*1.9*g)[:,None]+np.tanh(X)*.36*(1-.35*np.clip(e*1.5,0,1))[:,None]; mix[-int(.5*SR):]*=np.linspace(1,0,int(.5*SR))[:,None]; sf.write(O+"a.wav",np.tanh(mix),SR)
+    mix=V[:n,None]*.98+M*(MUS*1.9*g)[:,None]+np.tanh(X)*.27*(1-.35*e)[:,None]; mix[-int(.5*SR):]*=np.linspace(1,0,int(.5*SR))[:,None]; sf.write(O+"a.wav",np.tanh(mix),SR)
     subprocess.run(["ffmpeg","-y","-v","error","-i",O+"a.wav","-af","loudnorm=I=-14:TP=-2:LRA=11,aresample=192000,alimiter=limit=0.76:attack=2:release=60:level=false,aresample=48000","-c:a","aac","-b:a","256k",O+"a.m4a"],check=True)
 if __name__=="__main__":
     if sys.argv[1]=="prev":
