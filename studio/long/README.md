@@ -15,3 +15,8 @@ Check: transcribe the finished mix and compare with the script, look at one fram
 - Vertical story parts cut from the long videos come LATER, once there are several long videos to refer to. Do not make them before he asks.
 - Golf parts to use then: the horse name, Bimotor / Pikes Peak, Harlequin, W12.
 - Teaser music: keep it quiet (MUS .19 in teaser.py) and never cut it out for a line.
+
+## His voice (from 2026-12-27)
+- Polish every MP3 he sends first: `python3 studio/voice_polish.py in.mp3 out.wav` (less boxy, clearer, even level). Use its output instead of the small EQ in golf8/timing.py.
+- New sentences need ElevenLabs: he sends an MP3, or the secret ELEVENLABS_API_KEY is set (`tts.py`, `voice.yml`; never run live yet). Never clone his voice with another tool without asking.
+- He speaks about 180 words per minute; suggest ElevenLabs speed 0.95.
