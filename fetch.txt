@@ -1,5 +1,17 @@
-dir: bmw7g
-search: BMW i7 || i7 || interior,engine,rear,Rear,Heck,Innenraum,Motor,Cockpit,M70,Interior
-search: BMW 7 Series G70 || G70 || interior,engine,rear,Rear,Heck,Innenraum,Motor,Cockpit,Interior
-search: BMW 740i 2023 || 740,760,750,i7,G70 || interior,engine,rear,Rear,Heck,Innenraum,Motor,Cockpit,E38,E65,G11,F01,E23,E32,Interior
-search: BMW 750iL E38 blue || E38 || interior,engine,rear,Rear,Heck,Innenraum,Motor,Cockpit
+dir: bmw7e38
+File:BMW 750iL E38 (10005605254).jpg
+File:BMW 750iL E38 (12258657393).jpg
+File:BMW 750iL E38 (14201839836).jpg
+File:BMW 750iL E38 (14694076648).jpg
+File:BMW 750iL E38 (15205870996).jpg
+File:BMW 750iL E38 (15205871326).jpg
+File:BMW 750iL E38 (6855578076).jpg
+File:BMW 750iL E38 (6860214173).jpg
+File:BMW 750iL E38 (7579076734).jpg
+File:BMW 750iL E38 (8656790744).jpg
+File:BMW 750iL E38 (8754882042).jpg
+File:BMW 750iL E38 (8754882198).jpg
+File:BMW 750iL E38 (9224614874).jpg
+File:BMW 750iL E38 (9436672475).jpg
+searchsmall: BMW E38 front || E38;728,730,735,740,750 || interior,engine,rear,Rear,Heck,Innenraum,Motor,Cockpit
+searchsmall: BMW 7er E38 Facelift || E38 || interior,engine,rear,Rear,Heck,Innenraum,Motor,Cockpit
