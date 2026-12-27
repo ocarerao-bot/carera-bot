@@ -9,3 +9,9 @@ The user speaks the text himself (ElevenLabs, his own voice) and sends one MP3. 
 6. `music.py` (score per decade + effects from out/*.json), `mix.py`, `thumb.py`.
 Check: transcribe the finished mix and compare with the script, look at one frame per shot.
 7. `teaser.py render` = 9:16 teaser (post and story) for TikTok and Instagram, with the live waveform of his voice. The long video also gets an .srt for YouTube.
+
+## Plan (user, 2026-12-27)
+- Do not post the full long video on TikTok. Per long video: one 9:16 teaser for TikTok and Instagram.
+- Vertical story parts cut from the long videos come LATER, once there are several long videos to refer to. Do not make them before he asks.
+- Golf parts to use then: the horse name, Bimotor / Pikes Peak, Harlequin, W12.
+- Teaser music: keep it quiet (MUS .19 in teaser.py) and never cut it out for a line.
