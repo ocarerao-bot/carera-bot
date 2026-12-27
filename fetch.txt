@@ -1,13 +1,5 @@
-dir: bmw7
-File:1983-1986 BMW 735i (E23) sedan (2011-03-23) 01.jpg
-File:1984 BMW E23 728i (11073081245).jpg
-File:2002 BMW 740 iL (E38) (6283815447).jpg
-File:BMW 7-Series (E38) 750i (1995) (52858995458).jpg
-File:BMW 728 (E23) 2795cc registerd UK August 1979 photographed Knebworth August 2012.jpg
-File:BMW 740 V8 E38 side front.JPG
-search: BMW E23 735i || E23;733,735,745,728,732 || interior,engine,rear,Rear,Heck,Innenraum,Motor,Cockpit
-search: BMW 7er E23 front || E23 || interior,engine,rear,Rear,Heck,Innenraum,Motor,Cockpit
-search: BMW 750iL E38 || E38;740,750,728,730,735 || interior,engine,rear,Rear,Heck,Innenraum,Motor,Cockpit
-search: BMW i7 xDrive60 || i7,G70 || interior,engine,rear,Rear,Heck,Innenraum,Motor,Cockpit,M70
-search: BMW 740i G70 || G70;740,760,750,i7 || interior,engine,rear,Rear,Heck,Innenraum,Motor,Cockpit
-search: BMW 7 Series G70 IAA || G70,i7 || interior,engine,rear,Rear,Heck,Innenraum,Motor,Cockpit
+dir: bmw7g
+search: BMW i7 || i7 || interior,engine,rear,Rear,Heck,Innenraum,Motor,Cockpit,M70,Interior
+search: BMW 7 Series G70 || G70 || interior,engine,rear,Rear,Heck,Innenraum,Motor,Cockpit,Interior
+search: BMW 740i 2023 || 740,760,750,i7,G70 || interior,engine,rear,Rear,Heck,Innenraum,Motor,Cockpit,E38,E65,G11,F01,E23,E32,Interior
+search: BMW 750iL E38 blue || E38 || interior,engine,rear,Rear,Heck,Innenraum,Motor,Cockpit
