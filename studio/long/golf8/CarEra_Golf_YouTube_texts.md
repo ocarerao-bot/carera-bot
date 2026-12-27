@@ -28,7 +28,7 @@ Good to know:
 - The Harlequin is a digital recreation, some cars are recolored, and the 1976 electric Golf is shown with a symbol photo. The chat with the Golf 8 is invented for fun.
 - Narration: my own voice, generated with AI. Graphics, music and editing are AI-assisted.
 
-Photos (Wikimedia Commons, cut out and edited): Charles (CC BY 2.0); Andrew Bone (CC BY 2.0); Calreyn88 (CC BY-SA 4.0); Ethan Llamas (CC BY-SA 4.0); Alexander-93 (CC BY-SA 4.0); Triple-green (CC BY-SA 2.0); Jeremy (CC BY 2.0); Alexander Migl (CC BY-SA 4.0); MrWalkr (CC BY-SA 4.0); Bruno Kussler Marques (CC BY 2.0); EurovisionNim (CC BY-SA 4.0); M 93 (CC BY-SA 3.0 de)
+Photos (Wikimedia Commons, cut out and edited): Charles from Port Chester, New York (CC BY 2.0); Andrew Bone (CC BY 2.0); Calreyn88 (CC BY-SA 4.0); Ethan Llamas (CC BY-SA 4.0); Alexander-93 (CC BY-SA 4.0); Triple-green (CC BY-SA 2.0); Jeremy from Sydney, Australia (CC BY 2.0); Alexander Migl (CC BY-SA 4.0); MrWalkr (CC BY-SA 4.0); Bruno Kussler Marques (CC BY 2.0); EurovisionNim (CC BY-SA 4.0); M 93 (CC BY-SA 3.0 de)
 
 #carera #vwgolf #carhistory
 
