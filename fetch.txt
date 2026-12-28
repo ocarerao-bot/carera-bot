@@ -1,8 +1,6 @@
-dir: tbird
-search: Ford Thunderbird 1955 || Thunderbird;1955,1956,1957,55,56,57 || interior,engine,rear,Rear,Heck,Innenraum,Motor,Cockpit,dashboard
-search: Ford Thunderbird 1957 front || Thunderbird;1955,1956,1957,55,56,57 || interior,engine,rear,Rear,Heck,Innenraum,Motor,Cockpit,dashboard
-searchsmall: 1956 Ford Thunderbird || Thunderbird;1955,1956,1957 || interior,engine,rear,Rear,Heck,Innenraum,Motor,Cockpit,dashboard
-searchsmall: Ford Thunderbird Super Coupe || Thunderbird;Super Coupe,SC,1989,1990,1991,1992,1993,1994,1995,1996,1997 || interior,engine,rear,Rear,Heck,Innenraum,Motor,Cockpit,dashboard
-searchsmall: Ford Thunderbird tenth generation || Thunderbird;1989,1990,1991,1992,1993,1994,1995,1996,1997,Super Coupe,SC,MN12 || interior,engine,rear,Rear,Heck,Innenraum,Motor,Cockpit,dashboard
-search: Ford Thunderbird 2002 || Thunderbird;2002,2003,2004,2005 || interior,engine,rear,Rear,Heck,Innenraum,Motor,Cockpit,dashboard
-searchsmall: Ford Thunderbird eleventh generation || Thunderbird;2002,2003,2004,2005,retro,eleventh || interior,engine,rear,Rear,Heck,Innenraum,Motor,Cockpit,dashboard
+dir: tbird2
+searchsmall: Thunderbird Super Coupe || Thunderbird || interior,engine,rear,Rear,Heck,Innenraum,Motor,Cockpit,dashboard,1955,1956,1957,2002,2003,2004,2005
+searchsmall: Thunderbird SC || Thunderbird;SC,Super || interior,engine,rear,Rear,Heck,Innenraum,Motor,Cockpit,dashboard
+searchsmall: 1990 Ford Thunderbird || Thunderbird;1989,1990,1991,1992,1993 || interior,engine,rear,Rear,Heck,Innenraum,Motor,Cockpit,dashboard
+searchsmall: 1994 Ford Thunderbird || Thunderbird;1994,1995,1996,1997 || interior,engine,rear,Rear,Heck,Innenraum,Motor,Cockpit,dashboard
+searchsmall: Ford Thunderbird MN12 || Thunderbird || interior,engine,rear,Rear,Heck,Innenraum,Motor,Cockpit,dashboard,1955,1956,1957,2002,2003,2004,2005
