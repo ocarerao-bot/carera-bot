@@ -1,6 +1,8 @@
-dir: tbird2
-searchsmall: Thunderbird Super Coupe || Thunderbird || interior,engine,rear,Rear,Heck,Innenraum,Motor,Cockpit,dashboard,1955,1956,1957,2002,2003,2004,2005
-searchsmall: Thunderbird SC || Thunderbird;SC,Super || interior,engine,rear,Rear,Heck,Innenraum,Motor,Cockpit,dashboard
-searchsmall: 1990 Ford Thunderbird || Thunderbird;1989,1990,1991,1992,1993 || interior,engine,rear,Rear,Heck,Innenraum,Motor,Cockpit,dashboard
-searchsmall: 1994 Ford Thunderbird || Thunderbird;1994,1995,1996,1997 || interior,engine,rear,Rear,Heck,Innenraum,Motor,Cockpit,dashboard
-searchsmall: Ford Thunderbird MN12 || Thunderbird || interior,engine,rear,Rear,Heck,Innenraum,Motor,Cockpit,dashboard,1955,1956,1957,2002,2003,2004,2005
+dir: tbird3
+File:1994 Ford Thunderbird Super Coupe, front left, 07-20-2024.jpg
+File:1989 Ford Thunderbird Super Coupe (14694904502).jpg
+File:89 Ford Thunderbird SC (7299317186).jpg
+File:89 Ford Thunderbird SC (7299320722).jpg
+File:89 Ford Thunderbird SC (7299316172).jpg
+File:1990 Ford Thunderbird SC (33908056104).jpg
+File:Ford Thunderbird 3.8 1989 (10790667376).jpg
