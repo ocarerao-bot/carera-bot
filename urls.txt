@@ -1,2 +1,4 @@
-https://huggingface.co/rhasspy/piper-voices/resolve/main/fa/fa_IR/amir/medium/fa_IR-amir-medium.onnx fa_IR-amir-medium.onnx
-https://huggingface.co/rhasspy/piper-voices/resolve/main/fa/fa_IR/amir/medium/fa_IR-amir-medium.onnx.json fa_IR-amir-medium.onnx.json
+https://commons.wikimedia.org/w/api.php?action=query&list=search&srnamespace=6&srsearch=Thunderbird%20Super%20Coupe&srlimit=100&format=json tb_sc_search.json
+https://commons.wikimedia.org/w/api.php?action=query&list=search&srnamespace=6&srsearch=intitle%3AThunderbird%201991&srlimit=100&format=json tb_91_search.json
+https://commons.wikimedia.org/w/api.php?action=query&list=search&srnamespace=14&srsearch=Ford%20Thunderbird%20tenth%20generation&srlimit=50&format=json tb_cats.json
+https://commons.wikimedia.org/w/api.php?action=query&list=categorymembers&cmtitle=Category:Ford%20Thunderbird%20(tenth%20generation)&cmlimit=500&format=json tb_cat10.json
