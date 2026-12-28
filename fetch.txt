@@ -1,17 +1,8 @@
-dir: bmw7e38
-File:BMW 750iL E38 (10005605254).jpg
-File:BMW 750iL E38 (12258657393).jpg
-File:BMW 750iL E38 (14201839836).jpg
-File:BMW 750iL E38 (14694076648).jpg
-File:BMW 750iL E38 (15205870996).jpg
-File:BMW 750iL E38 (15205871326).jpg
-File:BMW 750iL E38 (6855578076).jpg
-File:BMW 750iL E38 (6860214173).jpg
-File:BMW 750iL E38 (7579076734).jpg
-File:BMW 750iL E38 (8656790744).jpg
-File:BMW 750iL E38 (8754882042).jpg
-File:BMW 750iL E38 (8754882198).jpg
-File:BMW 750iL E38 (9224614874).jpg
-File:BMW 750iL E38 (9436672475).jpg
-searchsmall: BMW E38 front || E38;728,730,735,740,750 || interior,engine,rear,Rear,Heck,Innenraum,Motor,Cockpit
-searchsmall: BMW 7er E38 Facelift || E38 || interior,engine,rear,Rear,Heck,Innenraum,Motor,Cockpit
+dir: tbird
+search: Ford Thunderbird 1955 || Thunderbird;1955,1956,1957,55,56,57 || interior,engine,rear,Rear,Heck,Innenraum,Motor,Cockpit,dashboard
+search: Ford Thunderbird 1957 front || Thunderbird;1955,1956,1957,55,56,57 || interior,engine,rear,Rear,Heck,Innenraum,Motor,Cockpit,dashboard
+searchsmall: 1956 Ford Thunderbird || Thunderbird;1955,1956,1957 || interior,engine,rear,Rear,Heck,Innenraum,Motor,Cockpit,dashboard
+searchsmall: Ford Thunderbird Super Coupe || Thunderbird;Super Coupe,SC,1989,1990,1991,1992,1993,1994,1995,1996,1997 || interior,engine,rear,Rear,Heck,Innenraum,Motor,Cockpit,dashboard
+searchsmall: Ford Thunderbird tenth generation || Thunderbird;1989,1990,1991,1992,1993,1994,1995,1996,1997,Super Coupe,SC,MN12 || interior,engine,rear,Rear,Heck,Innenraum,Motor,Cockpit,dashboard
+search: Ford Thunderbird 2002 || Thunderbird;2002,2003,2004,2005 || interior,engine,rear,Rear,Heck,Innenraum,Motor,Cockpit,dashboard
+searchsmall: Ford Thunderbird eleventh generation || Thunderbird;2002,2003,2004,2005,retro,eleventh || interior,engine,rear,Rear,Heck,Innenraum,Motor,Cockpit,dashboard
