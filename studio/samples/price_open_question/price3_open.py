@@ -1,0 +1,55 @@
+"""SAMPLE, not approved yet: Guess the price without the answer. Open question from the first frame (user did not like A or B), two hints, ends on 'YOUR GUESS?' and loops.
+Free zone for a quiz/poll sticker in every scene: x 140-940, y 1270-1530 (only small teaser labels sit there, the sticker may cover them)."""
+import sys; sys.path.insert(0,"/home/claude/vid/src")
+import math, random
+from PIL import Image, ImageDraw, ImageFont
+import anim as A, urban as U, panels as P, price_r5 as B
+from anim import prep, put, ease_out_back
+from anim7 import L7
+from logotimer import Timer
+from price_r5 import tag, Counter, Pulse, Delayed, bg_for
+import m5cfg
+# ---- EDIT PER CAR ----
+MP="/home/claude/vid/golf8/spr/"
+ERAS=[dict(year="1976",car=MP+"gti76.png",cw=960,cy=800,price=5500,cur="$",note="Golf GTI Mk1 · DM 13,850",pal=U.CFG[0]["pal"],posters=U.CFG[0]["posters"],seed=11,style="70"),
+      dict(year="2004",car=MP+"gti04.png",cw=960,cy=770,price=30000,cur="$",note="Golf V GTI · €24,200",pal=U.CFG[1]["pal"],posters=U.CFG[1]["posters"],seed=21,style="90"),
+      dict(year="2024",car=MP+"gti24.png",cw=930,cy=760,price=48000,cur="$",note="Golf 8 GTI · €44,505",pal=U.CFG[2]["pal"],posters=U.CFG[2]["posters"],seed=31,style="24")]
+NAME="VW GOLF GTI"; CHOICES=None          # right answer changes side from day to day; never say it in the video
+OUTDIR="/home/claude/vid/gtq/out/"
+OFF={"hook":0,"h1":4.0,"h2":7.0,"end":9.9}; DUR={"hook":4.0,"h1":3.0,"h2":2.9,"end":4.1}; TOT=14.0
+TEAL=(0,215,195); PINK=(255,90,150); K=(15,15,15); W_=(255,255,255); YE=(255,214,40)
+def sprite(e,cw):
+    car=Image.open(e["car"]).convert("RGBA"); car=car.crop(car.getbbox()); car=car.resize((cw,int(cw*car.height/car.width)),Image.LANCZOS); return U.hard_shadow(m5cfg.sticker_pad(car,14))
+def L(img,x,y,r,t0,dur,kind,frm=(0,0),idle=None): im,px,py=prep(img,x,y,r); return L7(im,px,py,t0,dur,kind,frm,idle)
+def choice(let,price,col,s=1.0):
+    f=ImageFont.truetype(B.INTER,int(82*s)); g=ImageFont.truetype(B.INTER,int(118*s)); w,h=int(490*s),int(176*s); im=Image.new("RGBA",(w+16,h+16),(0,0,0,0)); d=ImageDraw.Draw(im); b=int(128*s)
+    d.rounded_rectangle([4,4,w+12,h+12],int(30*s),fill=K+(255,)); d.rounded_rectangle([12,12,w+4,h+4],int(24*s),fill=YE+(255,)); d.rounded_rectangle([12,12,b,h+4],int(24*s),fill=col+(255,)); d.rectangle([b-26,12,b,h+4],fill=col+(255,)); d.rectangle([b,12,b+7,h+4],fill=K+(255,))
+    d.text((12+(b-12)/2,(h+16)/2),let,font=g,fill=K,anchor="mm"); d.text((b+7+(w+4-b-7)/2,(h+16)/2),price,font=f,fill=K,anchor="mm"); return U.hard_shadow(im,(9,11))
+class Bump:                                                 # A and B jump in turn, like "pick me"
+    def __init__(s,img,cx,cy,rot,ph,t0=0,pop=False): s.img,s.cx,s.cy,s.ph,s.t0,s.pop=img.rotate(rot,resample=Image.BICUBIC,expand=True),cx,cy,ph,t0,pop
+    def draw(s,base,t,rng):
+        t-=s.t0
+        if t<0: return
+        k=max(0,math.sin((t*1.25+s.ph)*2*math.pi))**3; sc=1+.075*k
+        if s.pop and t<.3: sc*=ease_out_back(t/.3,2.)
+        im=s.img.resize((max(2,int(s.img.width*sc)),max(2,int(s.img.height*sc))),Image.BILINEAR); put(base,im,s.cx-im.width/2,s.cy-im.height/2-14*k)
+def pick(still):                                            # first and last scene share this layout, so the end runs into the start
+    e=ERAS[0]; ls=[]; ls.append(L(U.spray_text(e["year"],230,W_,seed=5),345,215,-4,0,.35,"settle")); ls.append(L(U.spray_text("PRICE?",190,YE,seed=6),430,420,-3,0,.35,"settle")); ls.append(L(sprite(e,880),540,765,-3,0,.35,"settle",idle=(6,3,.8)))
+    ls.append(L(U.hard_shadow(U.label(NAME,54,W_,K)),790,988,3,0,.3,"settle")); ls.append(Bump(tag("$ ?,???",168),500,1192,-4,0)); return bg_for(e),ls
+def hook():
+    bg,ls=pick(0); ls.append(Pulse(U.hard_shadow(U.fit(U.spray_text("YOUR GUESS?",180,W_,seed=8),760)),540,1395)); ls.append(Timer(OFF["hook"],TOT,930,300,210)); return bg,ls,DUR["hook"],"70",1
+def mini(t0):
+    old=sprite(ERAS[0],330); return L(old,270,1395,-4,t0,.3,"pop")
+def hint(i,lab,key):
+    e=ERAS[i]; ls=[]; ls.append(L(U.hard_shadow(U.label(lab,60,K,YE)),400,175,-3,0,.3,"slide",(-1400,0))); ls.append(L(U.spray_text(e["year"],250,W_,seed=e["seed"]),400,345,-4,.05,.3,"slide",(0,-600)))
+    ls.append(L(sprite(e,e["cw"]),540,e["cy"]-25,-3,.05,.4,"slide",((1500 if i%2 else -1500),0),idle=(6,3,.8))); ls.append(Counter(e["price"],540,1090,.5,dur=1.1,cur=e["cur"])); ls.append(L(U.hard_shadow(U.label(e["note"],38,W_,K)),540,1212,-2,1.6,.3,"pop"))
+    ls.append(mini(.3)); ls.append(L(U.hard_shadow(U.label("AND 1976?",70,W_,(230,40,90))),720,1405,4,.5,.3,"pop")); ls.append(Timer(OFF[key],TOT,930,300,210)); return bg_for(e),ls,DUR[key],e["style"],10+i
+def end():
+    bg,ls=pick(1); ls.append(Pulse(U.hard_shadow(U.fit(U.spray_text("YOUR GUESS?",180,W_,seed=8),760)),540,1395)); ls.append(L(U.hard_shadow(U.label("ANSWER TOMORROW, PINNED",46,K,(0,235,170))),540,1545,-1,.9,.3,"pop")); ls.append(Timer(OFF["end"],TOT,930,300,210)); return bg,ls,DUR["end"],"70",1
+SC={"hook":hook,"h1":lambda:hint(2,"HINT 1: TODAY","h1"),"h2":lambda:hint(1,"HINT 2","h2"),"end":end}
+if __name__=="__main__":
+    import os; os.makedirs(OUTDIR+"scenes",exist_ok=True); os.makedirs(OUTDIR+"prev",exist_ok=True); A.OUT=OUTDIR; mode=sys.argv[1]
+    for n in sys.argv[2:] or list(SC):
+        bg,ls,d,st,sd=SC[n]()
+        if mode=="preview": A.render_scene(n,bg,ls,d,st,sd,preview={0,30,75,95})
+        else: A.render_scene(n,bg,ls,d,st,sd); print("done",n,flush=True)
