@@ -1,8 +1,12 @@
-dir: tbird3
-File:1994 Ford Thunderbird Super Coupe, front left, 07-20-2024.jpg
-File:1989 Ford Thunderbird Super Coupe (14694904502).jpg
-File:89 Ford Thunderbird SC (7299317186).jpg
-File:89 Ford Thunderbird SC (7299320722).jpg
-File:89 Ford Thunderbird SC (7299316172).jpg
-File:1990 Ford Thunderbird SC (33908056104).jpg
-File:Ford Thunderbird 3.8 1989 (10790667376).jpg
+dir: ferrari
+File:1976 Ferrari 308 GTB Group 4.jpg
+File:Ferrari 296 GTB Washington DC Metro Area, USA (1).jpg
+File:Ferrari 296 GTB.jpg
+File:Ferrari 296 GTS DSC 9039.jpg
+File:Ferrari 308 GTB 'Vetroresina' Group 4.jpg
+File:Ferrari-308-GTB-Balcon-dEmeraude-Saint-Briac-sur-Mer-byRundvald.jpg
+search: Ferrari F355 || F355,355 || interior,engine,rear,Challenge,motor,cockpit
+search: Ferrari F355 Berlinetta front || F355,355 || interior,engine,rear,motor,cockpit
+search: Ferrari 308 GTB front || 308 || interior,engine,rear,motor,cockpit,GT4
+search: Ferrari 308 GTS front || 308 || interior,engine,rear,motor,cockpit,GT4
+search: Ferrari 296 GTB front || 296 || interior,engine,rear,motor,cockpit
