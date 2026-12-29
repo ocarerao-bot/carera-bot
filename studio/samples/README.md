@@ -5,3 +5,5 @@ Waiting for the user's decision (2026-12-29):
   Proposed test: 2 weeks, one day with the answer, one day without, same opening.
 - `openings_mock.py`: 3 opening ideas per format (A was recommended for both).
 - 2026-12-29, 22:25: the user does NOT like the A or B version. New sample `price_open_question/`: only "$ ?,???" and "YOUR GUESS?", no choices, no answer in the video. Waiting for his decision.
+- 2026-12-29, 22:32: the user likes the A or B idea, but not as a plain question at the start or the end ("we must be more creative, let's make a cool outro"). New sample `price_garage/`:
+  open question at the start, two hints, then the outro: both prices on garage doors, engine behind the doors, they rise, SLAM, "TOMORROW." Music is muffled behind the doors, never cut. 15.9 s. Waiting for his decision.
