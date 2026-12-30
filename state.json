@@ -1,5 +1,5 @@
 {
- "next": 58,
+ "next": 59,
  "used": [
   "File:'04-'06 Jeep Wrangler TJ Convertible (Orange Julep).jpg",
   "File:-01 ITALY Fiat Panda 1980 ( 141) in snow in Milan.JPG",
@@ -92,6 +92,7 @@
   "File:2000 Peugeot 406 (D9 MY01) coupe (26952303902).jpg",
   "File:2000 Toyota Hilux (RZN154R) Xtra Cab 2-door utility (2009-01-07) 02.jpg",
   "File:2001 (51) Ford Focus Zetec Auto.jpg",
+  "File:2001 (X) Volkswagen Bora SE TDI.jpg",
   "File:2001 Mazda MX-5 S (NB) - 1.8 (140PS) petrol manual - 2025-05-05, front right.jpg",
   "File:2001 Mazda MX-5 S (NB) - 1.8 (140PS) petrol manual - 2025-05-05, rear right.jpg",
   "File:2001 Mazda MX-5 S (NB) - 1.8 (140PS) petrol manual - 2025-05-05, right side.jpg",
@@ -100,6 +101,7 @@
   "File:2002 BMW 740 iL (E38) (6283815447).jpg",
   "File:2002 Toyota Hilux (1).jpg",
   "File:2003 Ford F-150 XLT SuperCab Flareside 4x4 with XLT Sport Group, front left, 03-30-2023.jpg",
+  "File:2003 Volkswagen Bora S TDi 1.9 Front.jpg",
   "File:2006 Mazda3 (BK Series 2) SP23 sedan (2006-10-13) 02.jpg",
   "File:2006 Mazda3 (BK Series 2) SP23 sedan (2006-10-13) 04.jpg",
   "File:2006 Volkswagen New Beetle Luna 1.6 Front.jpg",
@@ -115,6 +117,8 @@
   "File:2019 Peugeot 508 GT-Line BlueHDi 1.5 (130 PS) Front (1).jpg",
   "File:2019 Porsche 911 992 Carrera S.jpg",
   "File:2019 Toyota Hilux SR.jpg",
+  "File:2019 Volkswagen Jetta in Platinum Gray Metallic (2), 10.27.19.jpg",
+  "File:2019 Volkswagen Jetta in Platinum Gray Metallic, 10.27.19.jpg",
   "File:2020 Toyota Hilux E (front left side view).jpg",
   "File:2021 DS 9 Performance Line Plus E-Tense.jpg",
   "File:2021 DS 9 Rivoli + E-Tense PHEV Auto.jpg",
@@ -132,6 +136,7 @@
   "File:2024 Honda Civic Type R FL5 in Championship White, front left, 06-30-2024.jpg",
   "File:2024 Mercedes-Benz W206 C180 Avantgarde in Mojave Silver, front right, 07-10-2024.jpg",
   "File:2024 Toyota Land Cruiser 250 VX in Platinum White Pearl Mica, front left.jpg",
+  "File:2025 Volkswagen Jetta VII DSC 7417.jpg",
   "File:23 Toyota Prius (XW60) 1.jpg",
   "File:8R engine in a 1971 Toyota Hilux.jpg",
   "File:Audi 100 C1 LS Front.jpg",
@@ -441,6 +446,8 @@
   "File:Volkswagen ID. Buzz 1X7A6258.jpg",
   "File:Volkswagen ID. Buzz 1X7A6264.jpg",
   "File:Volkswagen ID. Buzz 1X7A6724.jpg",
+  "File:Volkswagen Jetta MK1 (4549418139).jpg",
+  "File:Volkswagen Jetta Mk1.jpg",
   "File:Volkswagen Passat (B5.5) EU-Spec Washington DC Metro Area, USA (1).jpg",
   "File:Volkswagen Passat B1 (front), Denpasar.jpg",
   "File:Volkswagen Passat B1 (front, elevated), Denpasar.jpg",
@@ -457,5 +464,5 @@
   "File:Willys-Overland CJ-2A.jpg",
   "File:Würgauer Bergrennen Porsche 911-20220911-RM-115032.jpg"
  ],
- "last": "2026-12-29"
+ "last": "2026-12-30"
 }
