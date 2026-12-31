@@ -57,6 +57,7 @@ put(rev(1.0,80,320),15.0,0.6)                 # -> CTA rev
 put(horn(0.16),16.0,0.55); put(horn(0.2),16.22,0.55)   # double honk
 put(whoosh(0.9,up=False),19.1,0.35)           # loop-back
 k=Kokoro("/home/claude/vid/voice/kokoro-v1.0.onnx","/home/claude/vid/voice/voices-v1.0.bin")
+sys.path.insert(0,"/home/claude/vid/src"); import say; say.patch(k)   # brand names: studio/src/say.py
 LINES={"hook":("One car, three eras... and it started as a drawing in the sand.",0.15,3.8),
 "e74":("Forty-eight. Steel was rationed... so the body was aluminium.",4.1,3.85),
 "e97":("Ninety. Same shape... but now it's called Defender.",8.1,3.85),

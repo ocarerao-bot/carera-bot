@@ -57,6 +57,7 @@ put(rev(1.0,80,320),15.0,0.6)                 # -> CTA rev
 put(horn(0.16),16.0,0.55); put(horn(0.2),16.22,0.55)   # double honk
 put(whoosh(0.9,up=False),19.1,0.35)           # loop-back
 k=Kokoro("/home/claude/vid/voice/kokoro-v1.0.onnx","/home/claude/vid/voice/voices-v1.0.bin")
+sys.path.insert(0,"/home/claude/vid/src"); import say; say.patch(k)   # brand names: studio/src/say.py
 LINES={"hook":("The Mini... how much bigger did it get?",0.15,3.8),
 "e74":("Fifty-nine. Just three metres... it had to fit in a ten-foot box.",4.1,3.85),
 "e97":("Two thousand one. Half a metre longer... almost twice as heavy.",8.1,3.85),

@@ -77,6 +77,7 @@ for k in range(14):
     u=k/14; put(tick(1800+1600*u),13.6+0.9*(1-(1-u)**0.5),0.35)
 put(ching(),14.5,1.0); put(horn(0.16),15.6,0.5); put(horn(0.2),15.82,0.5)
 k=Kokoro("/home/claude/vid/voice/kokoro-v1.0.onnx","/home/claude/vid/voice/voices-v1.0.bin")
+sys.path.insert(0,"/home/claude/vid/src"); import say; say.patch(k)   # brand names: studio/src/say.py
 LINES={"hook":("Seventy-two. What did this cost new? Comment your guess!",0.1,3.35),
 "h1":("Hint: today it's twenty-nine thousand, four hundred eighty dollars.",3.65,3.75),
 "h2":("Nineteen eighty-four? Four thousand, seven hundred forty.",7.65,3.75),

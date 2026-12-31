@@ -196,6 +196,12 @@ If a line is too long, **shorten the text** – do not push the speed above 1.0.
 Music a bit louder, SFX quieter (templates already balanced). Mixes: `mix10_am_adam.wav` (with music) and
 `voice_sfx_nomusic.wav`.
 
+**Brand names must be SAID correctly (user, 2026-12-31: SEAT was spoken like the chair "seat" – it is "SAY-aht").**
+The mix templates call `say.patch(k)` (`src/say.py`); keep that line when you copy a template. It prints the phonemes of every
+line ("PH ..."). Before rendering, read the phonemes of make + model and compare them with how the brand is really pronounced
+(look it up if unsure). Wrong → add the brand to `SAY` in `studio/src/say.py`, push that fix to main, and build the mix again.
+Write the brand in `LINES` exactly as in `SAY` (e.g. "SEAT" in capitals).
+
 ## 7. Check, render, mux
 
 1. `python3 -I <script> preview` → build a sheet of the key frames (e.g. `*_100.png`) and LOOK at it:

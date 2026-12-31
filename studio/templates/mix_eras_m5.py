@@ -57,6 +57,7 @@ put(rev(1.0,80,320),15.0,0.6)                 # -> CTA rev
 put(horn(0.16),16.0,0.55); put(horn(0.2),16.22,0.55)   # double honk
 put(whoosh(0.9,up=False),19.1,0.35)           # loop-back
 k=Kokoro("/home/claude/vid/voice/kokoro-v1.0.onnx","/home/claude/vid/voice/voices-v1.0.bin")
+sys.path.insert(0,"/home/claude/vid/src"); import say; say.patch(k)   # brand names: studio/src/say.py
 LINES={"hook":("One car. Three eras. The BMW M5!",0.15,3.8),
 "e74":("Eighty-five. Under the hood... the engine of the M1 supercar.",4.1,3.85),
 "e97":("Ninety-eight. The first V8 M5... four hundred horsepower.",8.1,3.85),

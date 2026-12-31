@@ -70,6 +70,7 @@ for sc in (4.0,8.0,12.0):
         u=k/20; put(tick(1800+1600*u),sc+0.55+1.3*(1-(1-u)**0.5)*0.98,0.35)
     put(ching(),sc+1.85,0.8)
 k=Kokoro("/home/claude/vid/voice/kokoro-v1.0.onnx","/home/claude/vid/voice/voices-v1.0.bin")
+sys.path.insert(0,"/home/claude/vid/src"); import say; say.patch(k)   # brand names: studio/src/say.py
 LINES={"hook":("Guess what a Range Rover cost in nineteen seventy.",0.15,3.8),
 "e74":("Today? One hundred forty-two thousand, one hundred sixty dollars.",4.15,3.8),
 "e97":("Ninety-four? Forty-eight thousand, nine hundred forty dollars.",8.15,3.8),

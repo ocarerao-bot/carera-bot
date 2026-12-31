@@ -88,6 +88,7 @@ def pop(f0=420,T=0.09):
     t=np.arange(int(T*SR))/SR; return np.sin(2*np.pi*(f0*t+f0*3*t*t))*np.exp(-t/0.03)*0.8
 put(pop(),1.0,0.4); put(pop(520),1.35,0.4); put(ching(),0.05,0.35)
 k=Kokoro("/home/claude/vid/voice/kokoro-v1.0.onnx","/home/claude/vid/voice/voices-v1.0.bin")
+sys.path.insert(0,"/home/claude/vid/src"); import say; say.patch(k)   # brand names: studio/src/say.py
 LINES={"hook":("Guess how much the Golf GTI cost in nineteen seventy-six!",0.08,3.9),
 "h1":("Today's GTI? About forty-eight thousand.",4.1,2.95),
 "h2":("Two thousand four? About thirty thousand.",7.1,2.8),
