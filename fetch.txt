@@ -1,11 +1,18 @@
-dir: jetta2
-search: VW Jetta 1 || Jetta || interior,engine,rear,Heck,motor,cockpit
-search: Volkswagen Jetta A1 || Jetta || interior,engine,rear,Heck,motor,cockpit
-search: Volkswagen Jetta 1980 || Jetta || interior,engine,rear,motor,cockpit
-search: Volkswagen Jetta I GL || Jetta || interior,engine,rear,Heck,motor,cockpit
-search: Volkswagen Jetta GLI 1984 || Jetta || interior,engine,rear,motor,cockpit
-search: Volkswagen Jetta VII front || Jetta || interior,engine,rear,motor,cockpit,China
-search: 2022 Volkswagen Jetta || Jetta || interior,engine,rear,motor,cockpit
-search: 2023 Volkswagen Jetta GLI || Jetta || interior,engine,rear,motor,cockpit
-search: Volkswagen Jetta Kings Red || Jetta || interior,engine,rear,motor,cockpit
-search: Volkswagen Bora 1999 || Bora || interior,engine,rear,Heck,motor,cockpit,China,FAW,Variant
+dir: ibiza
+File:1989 Seat Ibiza Comfort 1.jpg
+File:1989 Seat Ibiza Comfort 2.jpg
+File:1989 Seat Ibiza Special 1.jpg
+File:SEAT Ibiza II EFI Logo 1993.jpg
+File:SEAT Ibiza II GLX 3-4 Frontal 1995.jpg
+File:Seat Ibiza II 1.4 (1997) (52925922990).jpg
+search: Seat Ibiza 1984 || Ibiza || interior,engine,rear,Heck,motor,cockpit,rally
+search: SEAT Ibiza I red || Ibiza || interior,engine,rear,Heck,motor,cockpit
+search: SEAT Ibiza 021A || Ibiza || interior,engine,rear,Heck,motor,cockpit
+search: SEAT Ibiza System Porsche || Ibiza || interior,rear,Heck,cockpit
+search: SEAT Ibiza 6K Cupra || Ibiza || interior,engine,rear,Heck,motor,cockpit
+search: SEAT Ibiza Kit Car || Ibiza || interior,engine,cockpit
+search: SEAT Ibiza GTI 1996 || Ibiza || interior,engine,rear,Heck,motor,cockpit
+search: SEAT Ibiza V FR || Ibiza || interior,engine,rear,Heck,motor,cockpit
+search: SEAT Ibiza 2017 || Ibiza || interior,engine,rear,Heck,motor,cockpit
+search: SEAT Ibiza 6F front || Ibiza || interior,engine,rear,Heck,motor,cockpit
+search: 2021 SEAT Ibiza || Ibiza || interior,engine,rear,Heck,motor,cockpit
