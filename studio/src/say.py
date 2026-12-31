@@ -5,6 +5,7 @@ Every line prints its phonemes ("PH ..."): read them and check make + model befo
 import re
 SAY={                       # brand -> phonemes
 "SEAT":"sˈeɪɑːt",           # SAY-aht, two syllables (user, 2026-12-31: "si-at", not the chair)
+"Porsche":"pˈɔːɹʃə",         # POR-shuh, two syllables (user, 2026-12-31)
 "Cupra":"kˈuːpɹə",
 "Bugatti":"buːɡˈɑːɾi",
 "Lancia":"lˈɑːntʃə",
