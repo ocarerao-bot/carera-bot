@@ -1,5 +1,5 @@
 {
- "next": 59,
+ "next": 60,
  "used": [
   "File:'04-'06 Jeep Wrangler TJ Convertible (Orange Julep).jpg",
   "File:-01 ITALY Fiat Panda 1980 ( 141) in snow in Milan.JPG",
@@ -57,6 +57,9 @@
   "File:1986 Range Rover Classic 3.5 V8 (40154381300).jpg",
   "File:1988 BMW M3 EVO I.jpg",
   "File:1989 Citroen XM Nuccio Bertone.jpg",
+  "File:1989 Seat Ibiza Comfort 1.jpg",
+  "File:1989 Seat Ibiza Comfort 2.jpg",
+  "File:1989 Seat Ibiza Special 1.jpg",
   "File:1990 Mercedes-Benz W460 300 GD, front left, Motul Trans Sport Show 2024, 05-25-2024.jpg",
   "File:1990 Toyota Celica (T180) - China (49350533272).jpg",
   "File:1990 Toyota Celica.jpg",
@@ -383,7 +386,10 @@
   "File:Renault Twingo 2014 (3).jpg",
   "File:Renault Twingo Dynamique (III) – Frontansicht, 24. Oktober 2015, Münster.jpg",
   "File:Renault Twingo III en Marín.jpg",
+  "File:SEAT Ibiza II EFI Logo 1993.jpg",
+  "File:SEAT Ibiza II GLX 3-4 Frontal 1995.jpg",
   "File:Scirocco Mk1 sporting Pirelli Cinturato P6.jpg",
+  "File:Seat Ibiza II 1.4 (1997) (52925922990).jpg",
   "File:Supra a80 krk.JPG",
   "File:TLCP J250 front (cropped).jpg",
   "File:TOYOTA COROLLA SEDAN (E210) China (13).jpg",
@@ -464,5 +470,5 @@
   "File:Willys-Overland CJ-2A.jpg",
   "File:Würgauer Bergrennen Porsche 911-20220911-RM-115032.jpg"
  ],
- "last": "2026-12-30"
+ "last": "2026-12-31"
 }
